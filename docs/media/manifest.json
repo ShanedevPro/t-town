@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "preparedAt": "2026-10-20T07:09:08.468Z",
+  "project": "T-Town",
+  "sourceBaseline": "dc9fb1ca9a7cdcd61258ee51d832e140afc543fe",
+  "status": "Reviewed release media; prepared fictional profiles, conversations and newspaper content.",
+  "capture": {
+    "source": "Actual rendered game in an isolated local development save",
+    "generatedMockGameplay": false,
+    "fictionalProfiles": [
+      "Alex",
+      "Riley"
+    ],
+    "preparedContent": [
+      "Resident conversation",
+      "Signal and Forum posts",
+      "Town Daily edition"
+    ],
+    "liveAiResponsesShown": false,
+    "languages": [
+      "en",
+      "zh-CN"
+    ],
+    "soundtrack": "None"
+  },
+  "distribution": {
+    "gitMediaDirectory": "docs/media/",
+    "releaseOnlyVideo": "T-Town-v0.1.0-gameplay.mp4",
+    "requiredCredits": "MEDIA-CREDITS.md",
+    "checksum": "SHA-256",
+    "manifestSelfHashOmitted": true
+  },
+  "checks": {
+    "fullVideoDecodePassed": true,
+    "screenshotCount": 6,
+    "animatedGifCount": 3,
+    "manuallyReviewedScreenshots": 6,
+    "manuallyReviewedVideoKeyframes": 8,
+    "offlineOcrAndQrReviewedImages": 14,
+    "qrCodesDetectedInReviewedImages": 0,
+    "knownPrivateIdentifierMatchesInReviewedImages": 0,
+    "limit": "Keyframe/OCR checks are bounded checks, not continuous OCR of every video frame or a live-AI acceptance test."
+  },
+  "files": [
+    {
+      "file": "01-world.png",
+      "bytes": 2738954,
+      "sha256": "1b2134e95735d0369968e5f7ee86ac2d9017c7244312e57b535b8acde22838e4",
+      "media": {
+        "width": 1440,
+        "height": 874,
+        "hasExif": false,
+        "hasXmp": false
+      }
+    },
+    {
+      "file": "02-conversations.png",
+      "bytes": 1205552,
+      "sha256": "f22324fe0bfc99936950410a08d5554abc570a7f8925b9527dae518653c50808",
+      "media": {
+        "width": 1440,
+        "height": 874,
+        "hasExif": false,
+        "hasXmp": false
+      }
+    },
+    {
+      "file": "03-quests.png",
+      "bytes": 1423569,
+      "sha256": "83fc5329d641519d360d6bbb7e39b15486b63e10966874be71b947835ce87e08",
+      "media": {
+        "width": 1440,
+        "height": 874,
+        "hasExif": false,
+        "hasXmp": false
+      }
+    },
+    {
+      "file": "04-social.png",
+      "bytes": 1847127,
+      "sha256": "0e7cab76dc69b585b8685b8599c7f2728894298de0cdffc203342c9f047add3e",
+      "media": {
+        "width": 1440,
+        "height": 874,
+        "hasExif": false,
+        "hasXmp": false
+      }
+    },
+    {
+      "file": "05-newspaper.png",
+      "bytes": 1337636,
+      "sha256": "e6fdc0e6b3d7803f619c4c824ff2770eddcff2d48f8dfeb10052759cdb370a43",
+      "media": {
+        "width": 1440,
+        "height": 874,
+        "hasExif": false,
+        "hasXmp": false
+      }
+    },
+    {
+      "file": "06-pets.png",
+      "bytes": 1595490,
+      "sha256": "45d11a41838bdcf0072e6e5cceb9d2f840f30c8600f83da1650912fe5ce13254",
+      "media": {
+        "width": 1440,
+        "height": 874,
+        "hasExif": false,
+        "hasXmp": false
+      }
+    },
+    {
+      "file": "MEDIA-CREDITS.md",
+      "bytes": 3666,
+      "sha256": "81e0a13cdda426c0b602e37043b2f0218f9eea9b2f39f28c5c3ae8ef92a9ae29"
+    },
+    {
+      "file": "README.md",
+      "bytes": 1561,
+      "sha256": "aed2c315c0a91016f1cf03d753ee6af600962a75718e86f62608cc08abd61884"
+    },
+    {
+      "file": "T-Town-v0.1.0-gameplay.mp4",
+      "bytes": 11497240,
+      "sha256": "ac42aa4033517933420649fe6ae2dab32db4dc9f7d07704dd2b577790e8b7634",
+      "media": {
+        "width": 1920,
+        "height": 1080,
+        "duration": 77.833333,
+        "codec": "h264",
+        "frameRate": "30/1",
+        "frames": 2335,
+        "audioStreams": 0
+      }
+    },
+    {
+      "file": "feature-conversations.gif",
+      "bytes": 340347,
+      "sha256": "16bcc1485d65eaf598d77f2db5c475d84ac16fc3769e02b7380c6beac63c7d44",
+      "media": {
+        "width": 640,
+        "height": 360,
+        "duration": 9.01,
+        "codec": "gif",
+        "frameRate": "25/3",
+        "frames": 72,
+        "audioStreams": 0
+      }
+    },
+    {
+      "file": "feature-pets.gif",
+      "bytes": 593753,
+      "sha256": "155b05e752f9951bd47d6fe45cd1ae0804d01f1e0bb7eccfe15d38fac7faf408",
+      "media": {
+        "width": 640,
+        "height": 360,
+        "duration": 10.01,
+        "codec": "gif",
+        "frameRate": "25/3",
+        "frames": 80,
+        "audioStreams": 0
+      }
+    },
+    {
+      "file": "overview.gif",
+      "bytes": 908370,
+      "sha256": "3fd24a2bf32624c545045f4360c9979c0073fc9bdc3c855679a6f609bf70d02c",
+      "media": {
+        "width": 640,
+        "height": 360,
+        "duration": 12.01,
+        "codec": "gif",
+        "frameRate": "25/3",
+        "frames": 96,
+        "audioStreams": 0
+      }
+    },
+    {
+      "file": "ttown-gameplay.srt",
+      "bytes": 817,
+      "sha256": "de969ddf2588fc9d6216bfb5314a83c9fa1c679e8309066d6d1ea8ee01a10b06"
+    }
+  ]
+}
