@@ -1,0 +1,109 @@
+{
+  "schemaVersion": "pet-presets-design-draft-2",
+  "status": "UNTUNED_PROPOSAL_NOT_PRODUCTION_CONFIG",
+  "origin": "Species directions accepted in the latest conversation; exact values are V2 implementation proposals.",
+  "limits": {
+    "maxPetsPerUserForMvp": 1,
+    "freeInitialChoice": true,
+    "paidSpeciesUnlocks": false,
+    "multiPetConcurrentTrips": false
+  },
+  "allBaseAbilitySums": 30,
+  "pets": [
+    {
+      "id": "cat",
+      "nameZh": "猫咪",
+      "initialPetStats": {
+        "energy": 100,
+        "mood": 70,
+        "knowledge": 9,
+        "charm": 9,
+        "creativity": 12
+      },
+      "personalityTraits": [
+        "好奇",
+        "独立"
+      ],
+      "softPreferenceTags": [
+        "bookstore_alley",
+        "creative_activity",
+        "solo_observation"
+      ],
+      "hardLocationRestrictions": [],
+      "selectionNotes": "偏好仅影响合法候选的选择，不覆盖本次嘱咐、预算、授权或实际世界状态。",
+      "assetStatus": "PET_CHARACTER_SPRITES_NOT_VERIFIED_IN_THIS_PACK"
+    },
+    {
+      "id": "dog",
+      "nameZh": "小狗",
+      "initialPetStats": {
+        "energy": 100,
+        "mood": 70,
+        "knowledge": 9,
+        "charm": 12,
+        "creativity": 9
+      },
+      "personalityTraits": [
+        "热情",
+        "直接"
+      ],
+      "softPreferenceTags": [
+        "pair_social",
+        "music",
+        "arcade_ktv_boardgame"
+      ],
+      "hardLocationRestrictions": [],
+      "selectionNotes": "偏好仅影响合法候选的选择，不覆盖本次嘱咐、预算、授权或实际世界状态。",
+      "assetStatus": "PET_CHARACTER_SPRITES_NOT_VERIFIED_IN_THIS_PACK"
+    },
+    {
+      "id": "fox",
+      "nameZh": "狐狸",
+      "initialPetStats": {
+        "energy": 100,
+        "mood": 70,
+        "knowledge": 12,
+        "charm": 9,
+        "creativity": 9
+      },
+      "personalityTraits": [
+        "爱琢磨",
+        "喜欢新点子"
+      ],
+      "softPreferenceTags": [
+        "ai_origin",
+        "puzzle",
+        "project"
+      ],
+      "hardLocationRestrictions": [],
+      "selectionNotes": "偏好仅影响合法候选的选择，不覆盖本次嘱咐、预算、授权或实际世界状态。",
+      "assetStatus": "PET_CHARACTER_SPRITES_NOT_VERIFIED_IN_THIS_PACK"
+    },
+    {
+      "id": "capybara",
+      "nameZh": "水豚",
+      "initialPetStats": {
+        "energy": 100,
+        "mood": 70,
+        "knowledge": 10,
+        "charm": 10,
+        "creativity": 10
+      },
+      "personalityTraits": [
+        "松弛",
+        "耐心"
+      ],
+      "softPreferenceTags": [
+        "food",
+        "cafe",
+        "low_pressure_activity",
+        "rest_when_needed"
+      ],
+      "hardLocationRestrictions": [],
+      "selectionNotes": "偏好仅影响合法候选的选择，不覆盖本次嘱咐、预算、授权或实际世界状态。",
+      "assetStatus": "PET_CHARACTER_SPRITES_NOT_VERIFIED_IN_THIS_PACK"
+    }
+  ],
+  "capybaraStabilityImplementation": "Prefer lower-pressure actions and recovery when needed; no hidden permanent damage modifier in MVP.",
+  "speciesAreFictionalGamePersonas": true
+}

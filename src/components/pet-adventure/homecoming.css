@@ -1,0 +1,434 @@
+/* Approved square-photo album. All shell adjustments are exclusive to this state. */
+.pet-homecoming-window {
+  container-type: inline-size;
+  --album-ink: #362014;
+  --album-edge: #92704b;
+  --album-paper: #fff7e6;
+  --pet-ink: #362014;
+  border: 3px solid #4a301e !important;
+  border-radius: 5px !important;
+  box-shadow:
+    0 3px 0 #281e16,
+    inset 0 0 0 2px #be9d68 !important;
+}
+.pet-homecoming-window .ttown-dialog-header {
+  min-height: clamp(50px, 5.3cqw, 70px);
+  background: repeating-linear-gradient(0deg, #ffffff05 0 1px, transparent 1px 5px),
+    linear-gradient(100deg, #795033, #5e3925);
+  box-shadow:
+    inset 0 2px #ac8558,
+    inset 0 -3px #452b1a;
+  padding: 5px 42px 5px 62px;
+}
+.pet-homecoming-window .ttown-dialog-header > b {
+  font-size: clamp(24px, 3.1cqw, 38px);
+}
+.pet-homecoming-window .ttown-dialog-header > button {
+  width: 52px;
+  height: 52px;
+  font-size: 26px;
+  box-shadow:
+    inset 0 2px #e4775e,
+    inset 0 -3px #7c2b22;
+}
+.pet-homecoming-window .pet-panel-body {
+  background: linear-gradient(105deg, #fffaf0, #fcf3df);
+  color: var(--album-ink);
+}
+.pet-homecoming-window .pet-tabs {
+  padding: 14px 4% 12px;
+  gap: 12px;
+  border-bottom: 0;
+  background: #fff7e6;
+}
+.pet-homecoming-window .pet-tabs button {
+  border: 2px solid var(--album-edge);
+  border-radius: 3px;
+  min-height: clamp(44px, 4.7cqw, 60px);
+  background: linear-gradient(#fffaf0, #f5ead1);
+  color: var(--album-ink);
+  font-size: clamp(16px, 2cqw, 26px);
+  box-shadow:
+    inset 0 2px #fffdf8,
+    inset 0 -2px #e6d5b5;
+}
+.pet-homecoming-window .pet-tabs button[aria-current='page'] {
+  background: linear-gradient(#ffe18b, #f7c957);
+  box-shadow:
+    inset 0 2px #fff0b9,
+    inset 0 -3px #d6a84f;
+}
+.pet-homecoming {
+  display: grid;
+  grid-template-columns: minmax(0, 1.36fr) minmax(0, 1fr);
+  gap: clamp(20px, 3.2cqw, 42px);
+  padding: 10px 3.3% 30px;
+  font-weight: 500;
+  color: var(--album-ink);
+}
+.pet-homecoming-photo-column,
+.pet-homecoming-story-column {
+  min-width: 0;
+}
+.pet-homecoming-photo-column {
+  padding: 0 14px 14px;
+  border: 1px solid #e1cba2;
+  border-radius: 5px;
+  background: linear-gradient(110deg, #fffaf080, transparent);
+}
+.pet-homecoming-story-column
+  > :is(.pet-homecoming-status, .pet-homecoming-story, .pet-homecoming-rewards) {
+  margin-left: 16px;
+}
+.pet-homecoming .pet-homecoming-place {
+  padding-top: 9px;
+}
+.pet-homecoming .pet-homecoming-place,
+.pet-homecoming .pet-homecoming-status {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 38px;
+  margin: 0 0 12px;
+  font-size: clamp(16px, 1.95cqw, 25px);
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+.pet-homecoming-place {
+  font-weight: 650;
+}
+.pet-homecoming-place > span {
+  font-size: 28px;
+}
+.pet-homecoming-status > span {
+  flex-shrink: 0;
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  background: #0aa869;
+  border: 2px solid #234335;
+  box-shadow: inset 1px 1px #8ce1b0;
+}
+.pet-homecoming .pet-homecoming-story-column .pet-homecoming-status { margin-left: 16px; }
+.pet-homecoming-frame {
+  position: relative;
+  aspect-ratio: 1;
+  margin: 0;
+  padding: 8px;
+  border: 1px solid #b99763;
+  background: #fff8e8;
+  box-shadow: inset 0 0 0 3px #eeddb8;
+}
+.pet-homecoming-photo {
+  position: absolute;
+  inset: 8px;
+  display: block;
+  width: calc(100% - 16px);
+  height: calc(100% - 16px);
+  object-fit: contain;
+  image-rendering: auto;
+}
+.pet-homecoming-frame .pet-moment-scene {
+  position: absolute;
+  inset: 8px;
+  width: calc(100% - 16px);
+  height: calc(100% - 16px);
+  border: 0;
+}
+.pet-photo-corner {
+  position: absolute;
+  width: 23px;
+  height: 23px;
+  background: linear-gradient(135deg, #f4d28b, #a67a38);
+  border: 2px solid #85602e;
+  box-shadow: inset 0 0 0 2px #efd09a;
+  clip-path: polygon(0 0, 100% 0, 100% 48%, 48% 48%, 48% 100%, 0 100%);
+  filter: drop-shadow(1px 1px 0 #614221);
+}
+.pet-photo-corner::after { content: ''; position: absolute; width: 4px; height: 4px; top: 4px; left: 4px; background: #805320; box-shadow: 1px 1px #ffe6a9; }
+.pet-photo-corner--tl {
+  top: -2px;
+  left: -2px;
+}
+.pet-photo-corner--tr {
+  top: -2px;
+  right: -2px;
+  transform: rotate(90deg);
+}
+.pet-photo-corner--bl {
+  bottom: -2px;
+  left: -2px;
+  transform: rotate(270deg);
+}
+.pet-photo-corner--br {
+  bottom: -2px;
+  right: -2px;
+  transform: rotate(180deg);
+}
+.pet-homecoming-story-column {
+  display: flex;
+  flex-direction: column;
+}
+.pet-homecoming-story {
+  flex: 1;
+  padding: 4px 0 20px;
+}
+.pet-homecoming-story h3 {
+  font-size: clamp(25px, 3.5cqw, 44px);
+  line-height: 1.35;
+  font-weight: 750;
+  margin: 0 0 18px;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+.pet-homecoming-story p {
+  font-size: clamp(16px, 1.94cqw, 24px);
+  line-height: 1.85;
+  font-weight: 400;
+  margin: 0;
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
+.pet-homecoming-rewards {
+  border-top: 1px solid #d4b47c;
+  padding: 16px 0 14px;
+  position: relative;
+}
+.pet-homecoming-rewards::before {
+  content: '';
+  width: 8px;
+  height: 8px;
+  transform: rotate(45deg);
+  background: #d7b989;
+  position: absolute;
+  top: -4px;
+  left: 50%;
+  box-shadow: 0 0 0 5px #fff7e6;
+}
+.pet-homecoming-rewards h4 {
+  margin: 0 0 10px;
+  font-size: clamp(15px, 1.65cqw, 21px);
+  font-weight: 500;
+}
+.pet-homecoming-reward-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 16px;
+  font-size: clamp(14px, 1.65cqw, 21px);
+}
+.pet-homecoming-find,
+.pet-homecoming-growth {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+.pet-homecoming-find {
+  text-align: left;
+  border: 0;
+  background: transparent;
+  min-height: 44px;
+  padding: 0;
+  color: inherit;
+  max-width: 100%;
+}
+.pet-homecoming-find span {
+  overflow-wrap: anywhere;
+}
+.pet-homecoming-find img {
+  width: clamp(36px, 4.7cqw, 58px);
+  height: clamp(36px, 4.7cqw, 58px);
+  object-fit: contain;
+}
+.pet-homecoming-growth .pet-art-icon {
+  width: 34px;
+  height: 34px;
+}
+.pet-homecoming-no-finds {
+  color: #77644f;
+}
+.pet-homecoming-actions {
+  display: grid;
+  gap: 12px;
+  margin-top: 8px;
+}
+.pet-homecoming .pet-album-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-width: 0;
+  min-height: clamp(48px, 6cqw, 76px);
+  padding: 10px 8px;
+  color: #392417;
+  font-size: clamp(16px, 2cqw, 25px);
+  font-weight: 650;
+  line-height: 1.3;
+  border: 2px solid #694824;
+  border-radius: 4px;
+  background: linear-gradient(#fff9e9, #f2e4c5);
+  box-shadow:
+    inset 0 0 0 2px #e1c798,
+    inset 0 4px #fffdf5,
+    0 3px #aa8957;
+}
+.pet-homecoming .pet-album-button--primary {
+  background: linear-gradient(115deg, #168959, #10774f);
+  color: #fffbee;
+  border-color: #294932;
+  box-shadow:
+    inset 0 0 0 2px #72a475,
+    inset 0 -4px #146241,
+    0 3px #9b845c;
+}
+.pet-album-button img {
+  width: 54px;
+  height: 54px;
+  object-fit: contain;
+  image-rendering: pixelated;
+}
+.pet-album-button:hover {
+  filter: brightness(1.06);
+}
+.pet-album-button:active {
+  transform: translateY(1px);
+}
+.pet-homecoming-secondary {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+.pet-homecoming :is(button, summary):focus-visible {
+  outline: 3px solid #9b5c12;
+  outline-offset: 4px;
+}
+.pet-homecoming-encounters {
+  margin: 0 0 12px;
+  font-size: 15px;
+}
+.pet-homecoming-encounters summary {
+  min-height: 44px;
+  cursor: pointer;
+  padding: 12px 0;
+}
+.pet-homecoming-no-photo {
+  position: absolute;
+  inset: 8px;
+  width: calc(100% - 16px);
+  height: calc(100% - 16px);
+  display: grid;
+  place-content: center;
+  text-align: center;
+  background: #eee8d3;
+}
+.pet-homecoming-no-photo img {
+  height: 230px;
+  max-width: 100%;
+  object-fit: contain;
+}
+@container (max-width: 1000px) {
+  .pet-homecoming .pet-homecoming-place,
+  .pet-homecoming .pet-homecoming-status {
+    min-height: 30px;
+    margin-bottom: 8px;
+    font-size: 17px;
+  }
+  .pet-homecoming-story {
+    padding-bottom: 10px;
+  }
+  .pet-homecoming-story h3 {
+    margin-bottom: 10px;
+    font-size: 26px;
+  }
+  .pet-homecoming-story p {
+    line-height: 1.6;
+    font-size: 16px;
+  }
+  .pet-homecoming-rewards {
+    padding: 10px 0;
+  }
+  .pet-homecoming-reward-row {
+    gap: 6px 10px;
+    font-size: 14px;
+  }
+  .pet-homecoming-find img {
+    width: 36px;
+    height: 36px;
+  }
+  .pet-homecoming .pet-album-button {
+    min-height: 48px;
+    padding: 6px;
+    font-size: 16px;
+    gap: 6px;
+  }
+  .pet-homecoming-actions {
+    gap: 8px;
+  }
+  .pet-homecoming-secondary {
+    gap: 8px;
+  }
+  .pet-album-button img {
+    width: 28px;
+    height: 28px;
+  }
+}
+@media (max-width: 650px) {
+  .pet-homecoming .pet-homecoming-story-column .pet-homecoming-status { margin-left: 0; }
+  .pet-homecoming {
+    grid-template-columns: 1fr;
+    gap: 22px;
+    padding: 14px 18px 24px;
+  }
+  .pet-homecoming-photo-column {
+    padding: 0 0 12px;
+    border: 0;
+    background: none;
+  }
+  .pet-homecoming-story-column
+    > :is(.pet-homecoming-status, .pet-homecoming-story, .pet-homecoming-rewards) {
+    margin-left: 0;
+  }
+  .pet-homecoming-window .pet-tabs {
+    padding: 8px;
+    gap: 6px;
+  }
+  .pet-homecoming-window .ttown-dialog-header {
+    padding: 4px 14px;
+  }
+  .pet-homecoming .pet-homecoming-place {
+    font-size: 17px;
+  }
+  .pet-homecoming-story h3 {
+    font-size: 26px;
+    margin-bottom: 12px;
+  }
+  .pet-homecoming-story p {
+    font-size: 16px;
+    line-height: 1.8;
+  }
+  .pet-homecoming .pet-album-button {
+    min-height: 52px;
+    font-size: 16px;
+    gap: 8px;
+  }
+  .pet-album-button img {
+    width: 28px;
+    height: 28px;
+  }
+  .pet-homecoming-secondary {
+    gap: 10px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pet-album-button:active {
+    transform: none;
+  }
+}
+.pet-postcard-thumbnail {
+  width: 64px;
+  height: 64px;
+  object-fit: cover;
+  border: 1px solid var(--pet-border, #7a6045);
+  image-rendering: auto;
+}

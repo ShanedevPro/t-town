@@ -1,0 +1,28 @@
+export const blackboardContactCopy = {
+  zh: {
+    title: '联系我们',
+    email: '邮箱反馈',
+    copy: '复制邮箱',
+    copied: '已复制',
+    copyFailed: '复制失败，请手动复制邮箱。',
+    wechatHint: '交流体验，分享建议',
+    viewQr: '查看入群二维码',
+    openQr: '查看原图',
+    qrAlt: '{{name}}入群二维码',
+    saveHint: '打开原图后可保存到相册。',
+    qrFailed: '二维码加载失败，请重新打开黑板报。',
+  },
+  en: {
+    title: 'Get in touch',
+    email: 'Email us',
+    copy: 'Copy email',
+    copied: 'Copied',
+    copyFailed: 'Unable to copy. Please copy the address manually.',
+    wechatHint: 'Share feedback and ideas',
+    viewQr: 'Show group QR code',
+    openQr: 'Open full-size image',
+    qrAlt: 'QR code for {{name}}',
+    saveHint: 'Open the full-size image to save it to your device.',
+    qrFailed: 'Unable to load the QR code. Please reopen the blackboard.',
+  },
+};

@@ -1,0 +1,74 @@
+.entry-backdrop {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  background: #253645;
+  pointer-events: none;
+}
+.entry-backdrop > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.entry-backdrop > img[data-crossfade='true'] {
+  animation: entry-scenery-reveal 1400ms ease-in-out both;
+}
+.entry-backdrop-name {
+  position: absolute;
+  left: max(24px, env(safe-area-inset-left));
+  bottom: max(20px, env(safe-area-inset-bottom));
+  color: #fff9dc;
+  font-size: 13px;
+  letter-spacing: 0.06em;
+  text-shadow: 0 1px 3px #000c;
+}
+.entry-choice-title {
+  display: grid;
+  align-items: center;
+  min-height: 44px;
+  padding-inline: 32px;
+  text-shadow: 0 1px 2px #000d;
+}
+.entry-choice-back {
+  position: absolute;
+  top: 12px;
+  left: 8px;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #f7ddab;
+  font-size: 24px;
+  line-height: 1;
+  text-shadow: 0 1px 2px #000d;
+  cursor: pointer;
+}
+.entry-choice-back:hover {
+  color: #fff9dc;
+}
+.entry-choice-back:focus-visible {
+  outline: 2px solid #f7ddab;
+  outline-offset: -4px;
+}
+[data-ttown-ui-v2='true'] .entry-choice-back {
+  color: #4a2f20;
+  text-shadow: none;
+}
+@keyframes entry-scenery-reveal {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .entry-backdrop > img[data-crossfade='true'] {
+    animation: none;
+  }
+}

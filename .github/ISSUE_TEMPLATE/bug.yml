@@ -1,0 +1,21 @@
+name: Reproducible bug
+description: Report a concrete game or setup problem using fictional data.
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Expected and observed behavior
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Minimal steps and environment
+      description:
+        Include commit, Node/Docker versions and synthetic steps. Never include keys or real chats.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Redacted evidence

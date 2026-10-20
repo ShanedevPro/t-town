@@ -1,0 +1,14 @@
+name: Focused proposal
+description: Discuss a small improvement or a material behavior change before coding.
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: User need and proposed behavior
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope, existing code and tradeoffs
+      description: Explain the smallest complete change and any API, save or asset-license impact.

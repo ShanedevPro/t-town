@@ -1,0 +1,147 @@
+.ack-admin {
+  display: grid;
+  gap: 20px;
+  color: #24140d;
+}
+.ack-admin-title,
+.ack-admin-records li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.ack-admin h2,
+.ack-admin h3 {
+  margin: 0;
+}
+.ack-admin button {
+  min-height: 44px;
+  padding: 8px 12px;
+  background: #fff9dc;
+  color: #24140d;
+  border: 1px solid #b7a078;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.ack-admin button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+.ack-admin button:focus-visible,
+.ack-admin input:focus-visible {
+  outline: 2px solid #2d6f91;
+  outline-offset: 2px;
+}
+.ack-admin button[aria-pressed='true'] {
+  background: #e7d6b3;
+}
+.ack-admin-records {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  border: 1px solid #cfbb95;
+  background: #fff9dc;
+}
+.ack-admin-records li {
+  padding: 12px;
+  flex-wrap: wrap;
+}
+.ack-admin-records li + li {
+  border-top: 1px solid #cfbb95;
+}
+.ack-admin small {
+  display: block;
+  color: #79664e;
+  font-size: 12px;
+  margin-top: 4px;
+}
+.ack-admin-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.ack-admin-editor {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: start;
+  gap: 24px;
+}
+.ack-admin fieldset {
+  display: grid;
+  gap: 16px;
+  padding: 20px;
+  border: 1px solid #cfbb95;
+  min-width: 0;
+}
+.ack-admin legend {
+  padding: 0 6px;
+  font-weight: 600;
+}
+.ack-admin label {
+  display: grid;
+  gap: 6px;
+  min-width: 0;
+  font-size: 13px;
+}
+.ack-admin input:not([type='checkbox']) {
+  width: 100%;
+  min-width: 0;
+  min-height: 42px;
+  border: 1px solid #b7a078;
+  border-radius: 4px;
+  background: white;
+  padding: 8px;
+  color: #24140d;
+}
+.ack-admin-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+.ack-admin label.ack-admin-check {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.ack-admin .ack-admin-publish {
+  background: #2d6f91;
+  color: white;
+  border-color: #2d6f91;
+}
+.ack-admin-preview {
+  padding: 16px;
+  border: 1px solid #b7a078;
+  background: #fff9dc;
+  min-width: 0;
+}
+.ack-admin-preview .supporter-thanks {
+  margin-top: 18px;
+}
+.ack-admin-preview .supporter-thanks-row {
+  grid-template-columns: 100px minmax(0, 1fr);
+  gap: 16px;
+}
+.ack-admin-preview .supporter-thanks-heading {
+  flex-wrap: wrap;
+}
+.ack-admin-preview .supporter-thanks-introduction {
+  border: 0;
+  padding: 0;
+}
+.ack-admin-error {
+  color: #9d3129;
+}
+@media (max-width: 1000px) {
+  .ack-admin-editor {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 520px) {
+  .ack-admin-fields {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .ack-admin fieldset {
+    padding: 12px;
+  }
+}

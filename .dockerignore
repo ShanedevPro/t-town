@@ -1,0 +1,13 @@
+.git
+node_modules
+.runtime
+dist
+coverage
+qa-reports
+test-results
+playwright-report
+.env*
+!.env.example
+*.pem
+*.key
+.DS_Store

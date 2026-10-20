@@ -1,0 +1,353 @@
+.goldie-portrait {
+  width: 64px;
+  height: 64px;
+  object-fit: contain;
+  image-rendering: pixelated;
+  flex: none;
+  pointer-events: none;
+}
+.webgame-shell-v11 canvas:focus-visible {
+  outline: 3px solid #dca82a;
+  outline-offset: -4px;
+}
+.goldie-bubble {
+  display: flex;
+  align-items: flex-end;
+  gap: 12px;
+  flex-shrink: 0;
+  color: #34251b;
+  font-family: inherit;
+  box-sizing: border-box;
+  pointer-events: none;
+}
+.goldie-bubble--floating {
+  position: absolute;
+  z-index: 45;
+  right: 18px;
+  bottom: calc(var(--ttown-dock-height, 84px) + 36px);
+  left: var(--goldie-map-left, auto);
+  width: min(520px, calc(100% - 32px));
+}
+.goldie-bubble--floating[data-location='top'] {
+  top: calc(var(--ttown-hud-height, 70px) + 28px);
+  bottom: auto;
+}
+.goldie-bubble--panel {
+  width: min(520px, 100%);
+  align-self: flex-end;
+  margin: 0 0 24px;
+  flex: none;
+  z-index: 1;
+  transform: translateX(clamp(0px, calc((100vw - 1120px) / 2), 120px));
+}
+.goldie-bubble-copy {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+  padding: 10px 14px 12px;
+  border: 2px solid #675335;
+  border-radius: 9px;
+  background: #fffbed;
+  box-shadow: 3px 5px 10px #39271933;
+  pointer-events: auto;
+}
+.goldie-bubble[data-pointer] .goldie-bubble-copy::after {
+  content: '';
+  position: absolute;
+  left: var(--goldie-pointer-x, 70%);
+  width: 14px;
+  height: 14px;
+  background: #fffbed;
+  pointer-events: none;
+  transform: translateX(-50%) rotate(45deg);
+}
+.goldie-bubble[data-pointer='down'] .goldie-bubble-copy::after {
+  bottom: -9px;
+  border-right: 2px solid #675335;
+  border-bottom: 2px solid #675335;
+}
+.goldie-bubble[data-pointer='up'] .goldie-bubble-copy::after {
+  top: -9px;
+  border-left: 2px solid #675335;
+  border-top: 2px solid #675335;
+}
+.goldie-bubble-heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.goldie-bubble-heading > b {
+  color: #724610;
+  font-size: 18px;
+}
+.goldie-bubble-heading > span {
+  font-size: 12px;
+  color: #6b5636;
+}
+.goldie-bubble-heading > button {
+  margin-left: auto;
+  min-width: 36px;
+  min-height: 36px;
+  border: 0;
+  border-radius: 6px;
+  background: #f3e8c9;
+  color: #34251b;
+  font-size: 20px;
+  cursor: pointer;
+}
+.goldie-bubble p {
+  font-size: 16px;
+  line-height: 1.6;
+  margin: 4px 0 0;
+  overflow-wrap: anywhere;
+}
+.goldie-actions,
+.goldie-draft-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.goldie-actions:not(:empty) {
+  margin-top: 10px;
+}
+.goldie-actions small {
+  font-size: 12px;
+  color: #6b5636;
+}
+.goldie-primary,
+.goldie-menu-option {
+  min-height: 44px;
+  padding: 9px 14px;
+  border: 3px solid #4e321a;
+  background: #ebbd58;
+  color: #34251b;
+  font-size: 14px;
+  font-weight: 800;
+  cursor: pointer;
+}
+.goldie-primary:hover,
+.goldie-menu-option:hover {
+  background: #f4d486;
+}
+.goldie-primary:disabled {
+  cursor: default;
+  opacity: 0.55;
+}
+.goldie-text-button {
+  min-height: 44px;
+  padding: 6px 8px;
+  color: #724610;
+  background: transparent;
+  border: 0;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+.goldie-error {
+  color: #942c1e;
+  font-size: 13px;
+  line-height: 1.5;
+}
+.goldie-invitation {
+  position: absolute;
+  z-index: 40;
+  right: 16px;
+  bottom: calc(var(--ttown-dock-height, 84px) + 32px);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 48px;
+  max-width: calc(100% - 32px);
+  padding: 6px 14px 6px 6px;
+  border: 2px solid #675335;
+  border-radius: 10px;
+  background: #fffbed;
+  color: #724610;
+  font-size: 13px;
+  font-weight: 800;
+  cursor: pointer;
+}
+.goldie-invitation .goldie-portrait,
+.goldie-contact .goldie-portrait {
+  width: 32px;
+  height: 32px;
+}
+.goldie-invitation small {
+  display: block;
+  color: #6b5636;
+  font-size: 11px;
+  font-weight: 400;
+}
+.goldie-profile,
+.goldie-library {
+  display: grid;
+  justify-items: center;
+  gap: 14px;
+  padding: 16px;
+  text-align: center;
+}
+.goldie-profile h2,
+.goldie-library h2,
+.goldie-help h2 {
+  margin: 0;
+  font-size: 23px;
+  line-height: 1.35;
+}
+.goldie-profile p,
+.goldie-library p {
+  margin: 0;
+  max-width: 42ch;
+  font-size: 14px;
+  line-height: 1.75;
+}
+.goldie-qr {
+  width: 200px;
+  height: 200px;
+  max-width: 100%;
+  object-fit: contain;
+  background: white;
+}
+.goldie-account {
+  overflow-wrap: anywhere;
+  font-size: 14px;
+  user-select: text;
+}
+.goldie-menu-option {
+  width: min(100%, 360px);
+  background: #fffbed;
+}
+.goldie-help {
+  padding: 8px;
+}
+.goldie-help details {
+  padding: 12px 0;
+  border-bottom: 1px solid #ad9061;
+}
+.goldie-help summary {
+  min-height: 44px;
+  display: list-item;
+  padding: 10px 4px;
+  font-weight: 800;
+  cursor: pointer;
+}
+.goldie-help p {
+  margin: 6px 0 14px;
+  font-size: 14px;
+  line-height: 1.7;
+}
+.goldie-contact {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 8px 12px;
+  margin-bottom: 10px;
+  border: 3px solid #8b611b;
+  background: #fffbed;
+  text-align: left;
+  font-size: 13px;
+}
+.goldie-contact small {
+  display: block;
+  color: #6b5636;
+  font-size: 11px;
+}
+[data-goldie-highlight='true'] {
+  outline: 3px solid #9b5810 !important;
+  outline-offset: 3px;
+  position: relative;
+  scroll-margin: 16px;
+}
+.goldie-bubble button:focus-visible,
+.goldie-invitation:focus-visible,
+.goldie-primary:focus-visible,
+.goldie-text-button:focus-visible,
+.goldie-menu-option:focus-visible,
+.goldie-help summary:focus-visible {
+  outline: 3px solid #80511b;
+  outline-offset: 3px;
+}
+.goldie-profile ::selection,
+.goldie-help ::selection,
+.goldie-bubble ::selection {
+  color: #24140d;
+  background: #f0c66d;
+}
+@media (max-width: 640px) {
+  .goldie-bubble {
+    gap: 8px;
+  }
+  .goldie-bubble .goldie-portrait {
+    width: 48px;
+    height: 48px;
+  }
+  .goldie-bubble-copy {
+    padding: 8px 10px 10px;
+  }
+  .goldie-bubble-heading > button {
+    min-width: 44px;
+    min-height: 44px;
+  }
+  .goldie-bubble--floating {
+    right: 10px;
+    bottom: calc(var(--ttown-dock-height, 76px) + 24px);
+    width: calc(100% - 20px);
+  }
+  .goldie-bubble p {
+    font-size: 13px;
+    line-height: 1.55;
+  }
+  .goldie-bubble-heading {
+    gap: 5px;
+  }
+  .goldie-bubble-heading > b {
+    font-size: 14px;
+  }
+  .goldie-bubble-heading > span {
+    font-size: 10px;
+  }
+  .goldie-actions small {
+    font-size: 11px;
+  }
+  .goldie-invitation {
+    right: 10px;
+    bottom: calc(var(--ttown-dock-height, 76px) + 24px);
+  }
+  .goldie-profile,
+  .goldie-library {
+    padding: 6px;
+    gap: 12px;
+  }
+  .goldie-profile h2,
+  .goldie-library h2 {
+    font-size: 21px;
+  }
+  body:has(textarea:focus, input:focus) .goldie-bubble--panel .goldie-portrait {
+    display: none;
+  }
+  body:has(textarea:focus, input:focus) .goldie-bubble--panel p {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  .goldie-bubble--panel {
+    margin-bottom: 16px;
+  }
+  .goldie-bubble--panel .goldie-bubble-copy {
+    max-height: 32dvh;
+    overflow-y: auto;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .goldie-bubble,
+  .goldie-portrait {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+.goldie-pet-nudge { position:absolute; left:12px; bottom:calc(var(--ttown-dock-height,88px) + 12px); z-index:30; display:flex; gap:12px; align-items:flex-start; width:min(420px,calc(100% - 24px)); padding:12px; border:3px solid #24140d; background:#fff9dc; color:#24140d; font:14px/1.4 system-ui,sans-serif; }
+.goldie-pet-nudge p { margin:6px 0; }.goldie-pet-nudge button { min-width:44px; min-height:44px; padding:8px; font-weight:bold; }.goldie-pet-nudge>button { margin-left:auto; }.goldie-pet-nudge>div { min-width:0; }.goldie-pet-nudge img { width:48px; }

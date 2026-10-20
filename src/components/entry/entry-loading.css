@@ -1,0 +1,105 @@
+.entry-shell:has(.entry-loading-screen) .entry-backdrop {
+  filter: brightness(0.82);
+}
+.entry-shell:has(.entry-loading-screen) .entry-shell-content {
+  min-height: 100svh;
+}
+.entry-loading-screen {
+  display: grid;
+  flex: 1;
+  place-items: center;
+  padding: 20px 8px 48px;
+}
+.entry-loading-panel {
+  display: grid;
+  align-content: center;
+  gap: 22px;
+  width: min(640px, 100%);
+  min-height: 352px;
+  padding: 32px;
+  border: 4px solid #24140d;
+  background: #fff9dc;
+  box-shadow:
+    inset 0 0 0 3px #fff0bd,
+    inset 0 0 0 5px #b68b56,
+    4px 4px 0 #7c4728,
+    7px 7px 0 #24140d,
+    0 12px 24px #24140d40;
+  color: #24140d;
+  font-family: system-ui, 'Segoe UI', sans-serif;
+  text-align: center;
+}
+.entry-loading-hourglass {
+  display: block;
+  margin: 0 auto 24px;
+  color: #7c4728;
+}
+.entry-loading-title {
+  margin: 0;
+  font-size: clamp(24px, 3vw, 36px);
+  font-weight: 800;
+  line-height: 1.35;
+}
+.entry-loading-recovery {
+  display: grid;
+  justify-items: center;
+  align-content: start;
+  gap: 18px;
+  min-height: 92px;
+}
+.entry-loading-recovery p {
+  margin: 0;
+  color: #65412a;
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+.entry-loading-recovery button {
+  min-height: 44px;
+  min-width: 104px;
+  padding: 8px 24px;
+  border: 3px solid #24140d;
+  background: #fff0bd;
+  box-shadow: inset -2px -2px 0 #b68b56;
+  color: #24140d;
+  font-size: 16px;
+  font-weight: 800;
+  cursor: pointer;
+}
+.entry-loading-recovery button:hover {
+  background: #f8dfad;
+}
+.entry-loading-recovery button:focus-visible {
+  outline: 3px solid #7c4728;
+  outline-offset: 4px;
+}
+@media (max-width: 420px) {
+  .entry-shell:has(.entry-loading-screen) .entry-brand-mark {
+    font-size: 26px;
+  }
+  .entry-loading-screen {
+    padding: 12px 4px 32px;
+  }
+  .entry-loading-panel {
+    min-height: 312px;
+    padding: 24px 16px;
+  }
+  .entry-loading-recovery p {
+    font-size: 15px;
+  }
+}
+@media (orientation: landscape) and (max-height: 480px) {
+  .entry-loading-screen {
+    padding: 8px 8px 16px;
+  }
+  .entry-loading-panel {
+    min-height: 0;
+    gap: 12px;
+    padding: 20px;
+  }
+  .entry-loading-hourglass {
+    margin-bottom: 12px;
+    width: 36px;
+    height: 36px;
+  }
+}

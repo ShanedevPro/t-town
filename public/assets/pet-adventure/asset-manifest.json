@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "pet-adventure-v2",
+  "petFrames": {
+    "species": [
+      "cat",
+      "dog",
+      "fox",
+      "capybara"
+    ],
+    "directions": [
+      "front",
+      "left",
+      "right",
+      "back"
+    ],
+    "modes": {
+      "idle": {
+        "frames": 4,
+        "fps": 2.4
+      },
+      "walk": {
+        "frames": 4,
+        "fps": 7
+      }
+    },
+    "size": 64,
+    "footAnchor": [
+      0.5,
+      0.9375
+    ],
+    "pathPattern": "pets/{species}/{mode}/{direction}/{frame}.png"
+  },
+  "itemIcons": {
+    "count": 82,
+    "sizes": [
+      64,
+      128
+    ],
+    "ids": [
+      "wdk-ramen-sticker",
+      "wdk-jianbing-keychain",
+      "wdk-korean-chopstick-sleeve",
+      "wdk-bubble-tea-sticker",
+      "wdk-late-night-receipt",
+      "wdk-mint-tin",
+      "wdk-breakfast-sleeve",
+      "wdk-crooked-dumpling-model",
+      "wdk-wrong-name-sleeve",
+      "wdk-cat-coaster",
+      "wdk-latte-practice-card",
+      "wdk-coffee-bean-label",
+      "wdk-dessert-spoon",
+      "wdk-menu-recommendation",
+      "wdk-coffee-grounds-badge",
+      "wdk-solo-window-photo",
+      "wdk-glow-bracelet",
+      "wdk-dance-reflective-sticker",
+      "wdk-stamped-entry-ticket",
+      "wdk-band-badge",
+      "wdk-concert-leaflet",
+      "wdk-dj-sticker",
+      "wdk-sealed-earplugs",
+      "wdk-curtain-paper-flower",
+      "wdk-arcade-ticket",
+      "wdk-souvenir-arcade-token",
+      "wdk-plush-keychain",
+      "wdk-rhythm-scorecard",
+      "wdk-karaoke-songlist",
+      "wdk-billiards-scorecard",
+      "wdk-boardgame-role-card",
+      "wdk-paper-crown",
+      "wdk-old-bookmark",
+      "wdk-bookplate",
+      "wdk-typewriter-postcard",
+      "wdk-washi-sample",
+      "wdk-wudaokou-pixel-sticker",
+      "wdk-crooked-print",
+      "wdk-building-sketch",
+      "wdk-folded-mini-book",
+      "wdk-metro-ticket-sticker",
+      "wdk-night-route-card",
+      "wdk-fallen-leaf",
+      "wdk-pressed-flower",
+      "wdk-street-rubbing",
+      "wdk-rain-sticker",
+      "wdk-before-dawn-photo",
+      "wdk-square-stamp-card",
+      "wdk-idea-napkin",
+      "wdk-question-notes",
+      "wdk-conference-pass",
+      "wdk-crooked-printed-cat",
+      "wdk-open-source-sticker",
+      "wdk-escape-keycap",
+      "wdk-error-screenshot",
+      "wdk-nameless-project-card",
+      "wdk-cross-campus-note",
+      "wdk-team-photo",
+      "wdk-friendship-bracelet",
+      "wdk-exchanged-campus-sticker",
+      "wdk-night-run-bib",
+      "wdk-volunteer-sticker",
+      "wdk-shared-doodle",
+      "wdk-paper-airplane",
+      "wdk-dj-setlist",
+      "wdk-hidden-menu",
+      "wdk-mysterious-note",
+      "wdk-offkey-receipt",
+      "wdk-failed-recipe",
+      "wdk-demo-usb",
+      "wdk-rain-graffiti-map",
+      "wdk-reviewer-two",
+      "wdk-before-city-awakes",
+      "wdk-midnight-vinyl",
+      "wdk-foodie-golden-spoon",
+      "wdk-journal-acceptance",
+      "wdk-rice-ball",
+      "wdk-hot-coffee",
+      "wdk-small-cake",
+      "wdk-hot-soup",
+      "wdk-research-workbook",
+      "wdk-creative-practice-card"
+    ],
+    "pathPattern": "items/{size}/{id}.png"
+  },
+  "maps": {
+    "wudaokou": {
+      "path": "maps/wudaokou.png",
+      "width": 1536,
+      "height": 1024,
+      "logicalGrid": [
+        48,
+        32
+      ]
+    },
+    "thuMetroEntrance": {
+      "path": "maps/thu-metro-entrance.png"
+    }
+  },
+  "ui": {
+    "mysteryEgg": "ui/mystery-egg.png"
+  }
+}

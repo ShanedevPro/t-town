@@ -1,0 +1,184 @@
+.board-contacts {
+  margin: 8px 8px 2px;
+  padding-top: 20px;
+  border-top: 1px solid #aa9374;
+  color: #24140d;
+}
+.board-contacts h2 {
+  margin: 0 0 16px;
+  font-size: 17px;
+  font-weight: 700;
+}
+.board-contact-methods {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+  gap: 20px;
+  align-items: start;
+}
+.board-contact-method {
+  display: flex;
+  min-width: 0;
+  gap: 12px;
+  align-items: center;
+}
+.board-contact-method + .board-contact-method {
+  border-left: 1px solid #cfbb95;
+  padding-left: 20px;
+}
+.board-contact-icon {
+  flex-shrink: 0;
+  color: #654b37;
+}
+.board-contact-copy {
+  display: grid;
+  min-width: 0;
+  flex: 1;
+  gap: 5px;
+  font-size: 12px;
+  color: #654b37;
+  overflow-wrap: anywhere;
+}
+.board-contact-copy h3,
+.board-contact-copy strong {
+  margin: 0;
+  color: #24140d;
+  font-size: 14px;
+  font-weight: 700;
+}
+.board-contact-copy a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.board-contacts button,
+.board-contact-qr-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 44px;
+  border: 1px solid #7c4728;
+  background: #fff4d1;
+  color: #50331e;
+  padding: 8px 12px;
+  border-radius: 2px;
+  font-size: 12px;
+  white-space: nowrap;
+}
+.board-contacts button:hover,
+.board-contact-wechat summary:hover .board-contact-qr-toggle {
+  background: #f7e5b6;
+}
+.board-contacts button:focus-visible,
+.board-contacts a:focus-visible,
+.board-contact-wechat summary:focus-visible {
+  outline: 3px solid #2d6f91;
+  outline-offset: 3px;
+}
+.board-contact-status:empty {
+  display: none;
+}
+.board-contact-status {
+  font-size: 11px;
+}
+.board-contact-wechat {
+  display: block;
+}
+.board-contact-wechat summary {
+  display: flex;
+  list-style: none;
+  gap: 12px;
+  align-items: center;
+  cursor: pointer;
+}
+.board-contact-wechat summary::-webkit-details-marker {
+  display: none;
+}
+.board-contact-chevron {
+  transition: transform 0.15s ease;
+}
+.board-contact-wechat[open] .board-contact-chevron {
+  transform: rotate(180deg);
+}
+.board-contact-qr {
+  display: grid;
+  justify-items: center;
+  gap: 10px;
+  margin-top: 18px;
+  color: #654b37;
+  font-size: 12px;
+  text-align: center;
+}
+.board-contact-qr img {
+  display: block;
+  width: 184px;
+  height: 184px;
+  object-fit: contain;
+  background: white;
+}
+.board-contact-qr a {
+  color: #2d6f91;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.blackboard-modal .partner-contact-footer .board-contact-qr > .board-contact-qr-image-cropped {
+  position: relative;
+  display: block;
+  width: min(216px, 100%);
+  aspect-ratio: 1;
+  overflow: hidden;
+  background: white;
+  border: 1px solid #cfbb95;
+  border-radius: 2px;
+}
+.blackboard-modal > div:first-child {
+  flex-shrink: 0;
+}
+.blackboard-modal .ttown-modal-scroll {
+  overflow-x: hidden;
+  scrollbar-width: thin;
+  scrollbar-color: #aa9374 #fff4d1;
+}
+.ack-admin-preview .board-contact-methods {
+  grid-template-columns: minmax(0, 1fr);
+}
+.ack-admin-preview .board-contact-method + .board-contact-method {
+  border-left: 0;
+  border-top: 1px solid #cfbb95;
+  padding: 18px 0 0;
+}
+@media (max-width: 760px) {
+  .board-contact-methods {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+  .board-contact-method + .board-contact-method {
+    border-left: 0;
+    border-top: 1px solid #cfbb95;
+    padding: 18px 0 0;
+  }
+}
+@media (max-width: 420px) {
+  .board-contacts {
+    margin-inline: 2px;
+  }
+  .board-contact-method,
+  .board-contact-wechat summary {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .board-contact-icon {
+    width: 26px;
+    height: 26px;
+  }
+  .board-contact-copy {
+    min-width: 130px;
+  }
+  .board-contact-qr-toggle {
+    margin-left: 36px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .board-contact-chevron {
+    transition: none;
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "assets": [
+    {
+      "file": "01-classroom-real-landscape.webp",
+      "width": 1672,
+      "height": 941,
+      "bytes": 204882
+    },
+    {
+      "file": "02-classroom-drowsy-landscape.webp",
+      "width": 1672,
+      "height": 941,
+      "bytes": 91336
+    },
+    {
+      "file": "03-class-ended-pixel-landscape.webp",
+      "width": 1672,
+      "height": 941,
+      "bytes": 245710
+    },
+    {
+      "file": "04-leaving-classroom-pixel-landscape.webp",
+      "width": 1672,
+      "height": 941,
+      "bytes": 154030
+    },
+    {
+      "file": "05-auditorium-lawn-pixel-landscape.webp",
+      "width": 1672,
+      "height": 941,
+      "bytes": 298328
+    },
+    {
+      "file": "06-lawn-egg-closeup-pixel-landscape.webp",
+      "width": 1672,
+      "height": 941,
+      "bytes": 377400
+    },
+    {
+      "file": "07-seated-bear-hazy-v2.webp",
+      "width": 1672,
+      "height": 941,
+      "bytes": 125914
+    },
+    {
+      "file": "01-classroom-real-portrait.webp",
+      "width": 941,
+      "height": 1672,
+      "bytes": 222194
+    },
+    {
+      "file": "03-class-ended-pixel-portrait.webp",
+      "width": 941,
+      "height": 1672,
+      "bytes": 243198
+    },
+    {
+      "file": "04-leaving-classroom-pixel-portrait.webp",
+      "width": 941,
+      "height": 1672,
+      "bytes": 204076
+    },
+    {
+      "file": "05-auditorium-lawn-pixel-portrait.webp",
+      "width": 941,
+      "height": 1672,
+      "bytes": 366088
+    },
+    {
+      "file": "06-lawn-egg-closeup-pixel-portrait.webp",
+      "width": 941,
+      "height": 1672,
+      "bytes": 491324
+    },
+    {
+      "file": "07-seated-bear-hazy-portrait.webp",
+      "width": 941,
+      "height": 1672,
+      "bytes": 139720
+    },
+    {
+      "file": "mystery-egg-t-v1.webp",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 54528
+    }
+  ]
+}

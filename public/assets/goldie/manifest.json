@@ -1,0 +1,220 @@
+{
+  "reference": "docs/ui-references/goldie-approved/reference.png",
+  "generation": "built-in image_gen",
+  "sources": {
+    "atlas": {
+      "size": [
+        1086,
+        1448
+      ],
+      "mode": "RGB",
+      "sha256": "b2b5f005eded506aca489c90e1b65b9e322041e8c55f68bd9162e08009536f47"
+    },
+    "portraits": {
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGB",
+      "sha256": "df585e78999d44285639fda9d78699ed1837851944cdc97edc9f3c332a6df0a2"
+    }
+  },
+  "atlas": {
+    "size": [
+      192,
+      256
+    ],
+    "frameSize": 64,
+    "footBaseline": 60,
+    "standingColumn": 1,
+    "frames": [
+      {
+        "id": "down_0",
+        "sourceBox": [
+          143,
+          24,
+          377,
+          360
+        ],
+        "bounds": [
+          16,
+          4,
+          55,
+          60
+        ]
+      },
+      {
+        "id": "down_1",
+        "sourceBox": [
+          448,
+          24,
+          675,
+          360
+        ],
+        "bounds": [
+          16,
+          4,
+          53,
+          60
+        ]
+      },
+      {
+        "id": "down_2",
+        "sourceBox": [
+          758,
+          26,
+          985,
+          356
+        ],
+        "bounds": [
+          16,
+          4,
+          55,
+          60
+        ]
+      },
+      {
+        "id": "left_0",
+        "sourceBox": [
+          154,
+          376,
+          332,
+          692
+        ],
+        "bounds": [
+          19,
+          4,
+          51,
+          60
+        ]
+      },
+      {
+        "id": "left_1",
+        "sourceBox": [
+          454,
+          376,
+          632,
+          699
+        ],
+        "bounds": [
+          19,
+          4,
+          50,
+          60
+        ]
+      },
+      {
+        "id": "left_2",
+        "sourceBox": [
+          765,
+          377,
+          939,
+          693
+        ],
+        "bounds": [
+          18,
+          4,
+          49,
+          60
+        ]
+      },
+      {
+        "id": "right_0",
+        "sourceBox": [
+          160,
+          718,
+          334,
+          1032
+        ],
+        "bounds": [
+          15,
+          4,
+          46,
+          60
+        ]
+      },
+      {
+        "id": "right_1",
+        "sourceBox": [
+          458,
+          718,
+          635,
+          1037
+        ],
+        "bounds": [
+          15,
+          4,
+          45,
+          60
+        ]
+      },
+      {
+        "id": "right_2",
+        "sourceBox": [
+          759,
+          718,
+          934,
+          1032
+        ],
+        "bounds": [
+          15,
+          4,
+          46,
+          60
+        ]
+      },
+      {
+        "id": "up_0",
+        "sourceBox": [
+          143,
+          1056,
+          337,
+          1377
+        ],
+        "bounds": [
+          13,
+          4,
+          47,
+          60
+        ]
+      },
+      {
+        "id": "up_1",
+        "sourceBox": [
+          447,
+          1056,
+          632,
+          1376
+        ],
+        "bounds": [
+          15,
+          4,
+          46,
+          60
+        ]
+      },
+      {
+        "id": "up_2",
+        "sourceBox": [
+          742,
+          1056,
+          941,
+          1374
+        ],
+        "bounds": [
+          13,
+          4,
+          48,
+          60
+        ]
+      }
+    ]
+  },
+  "portraits": [
+    "neutral.png",
+    "pointing.png",
+    "happy.png",
+    "thinking.png"
+  ],
+  "processing": "Connected neutral-background removal; silhouette extraction; nearest-neighbor packing; originals retained."
+}

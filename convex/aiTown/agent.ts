@@ -1,0 +1,386 @@
+import { ObjectType, v } from 'convex/values';
+import { GameId, parseGameId } from './ids';
+import { agentId, conversationId, playerId } from './ids';
+import { Game } from './game';
+import {
+  ACTION_TIMEOUT,
+  AWKWARD_CONVERSATION_TIMEOUT,
+  CONVERSATION_COOLDOWN,
+  CONVERSATION_DISTANCE,
+  INVITE_ACCEPT_PROBABILITY,
+  INVITE_TIMEOUT,
+  MAX_CONVERSATION_DURATION,
+  MAX_CONVERSATION_MESSAGES,
+  MESSAGE_COOLDOWN,
+  MIDPOINT_THRESHOLD,
+} from '../constants';
+import type { FunctionArgs } from 'convex/server';
+import type { MutationCtx } from '../_generated/server';
+import { distance } from '../util/geometry';
+import { internal } from '../_generated/api';
+import { movePlayer, stopPlayer } from './movement';
+import {
+  conversationHasHumanParticipant,
+  shouldAgentAutoContinueAfterOwnMessage,
+  shouldUseHardConversationLimit,
+} from './conversationPolicy';
+
+export class Agent {
+  id: GameId<'agents'>;
+  playerId: GameId<'players'>;
+  toRemember?: GameId<'conversations'>;
+  lastConversation?: number;
+  lastInviteAttempt?: number;
+  inProgressOperation?: {
+    name: string;
+    operationId: string;
+    started: number;
+  };
+
+  constructor(serialized: SerializedAgent) {
+    const { id, lastConversation, lastInviteAttempt, inProgressOperation } = serialized;
+    const playerId = parseGameId('players', serialized.playerId);
+    this.id = parseGameId('agents', id);
+    this.playerId = playerId;
+    this.toRemember =
+      serialized.toRemember !== undefined
+        ? parseGameId('conversations', serialized.toRemember)
+        : undefined;
+    this.lastConversation = lastConversation;
+    this.lastInviteAttempt = lastInviteAttempt;
+    this.inProgressOperation = inProgressOperation;
+  }
+
+  tick(game: Game, now: number) {
+    const player = game.world.players.get(this.playerId);
+    if (!player) {
+      throw new Error(`Invalid player ID ${this.playerId}`);
+    }
+    const conversation = game.world.playerConversation(player);
+    const member = conversation?.participants.get(player.id);
+    const yieldingToHuman = isHumanApproachingTarget(
+      player.id,
+      player.position,
+      game.world.players.values(),
+    );
+    if (yieldingToHuman) {
+      // A student's explicit approach intent takes priority over ambient NPC
+      // movement. Keep any asynchronous operation intact so its completion can
+      // still be reconciled, but hold the NPC in place until the student is no
+      // longer approaching or standing within conversation distance.
+      if (player.pathfinding) {
+        stopPlayer(player);
+      }
+      return;
+    }
+    if (this.inProgressOperation) {
+      if (now < this.inProgressOperation.started + ACTION_TIMEOUT) {
+        // Wait on the operation to finish.
+        return;
+      }
+      console.log(`Timing out ${JSON.stringify(this.inProgressOperation)}`);
+      delete this.inProgressOperation;
+    }
+    const doingActivity = player.activity && player.activity.until > now;
+    if (doingActivity && (conversation || player.pathfinding)) {
+      player.activity!.until = now;
+    }
+    // Idle agents choose an activity or destination. While walking they may
+    // search once for a conversation partner; lastInviteAttempt applies the
+    // existing cooldown so this cannot flood the input queue.
+    if (
+      shouldStartAgentDoSomething({
+        hasConversation: Boolean(conversation),
+        doingActivity: Boolean(doingActivity),
+        hasPathfinding: Boolean(player.pathfinding),
+        recentlyAttemptedInvite: Boolean(
+          this.lastInviteAttempt &&
+            now < this.lastInviteAttempt + CONVERSATION_COOLDOWN,
+        ),
+      })
+    ) {
+      this.startOperation(game, now, 'agentDoSomething', {
+        worldId: game.worldId,
+        player: player.serialize(),
+        otherFreePlayers: [...game.world.players.values()]
+          .filter((p) => p.id !== player.id)
+          .filter(
+            (p) => ![...game.world.conversations.values()].find((c) => c.participants.has(p.id)),
+          )
+          .map((p) => p.serialize()),
+        agent: this.serialize(),
+        map: game.worldMap.serialize(),
+      });
+      return;
+    }
+    // Check to see if we have a conversation we need to remember.
+    if (this.toRemember) {
+      // Fire off the action to remember the conversation.
+      console.log(`Agent ${this.id} remembering conversation ${this.toRemember}`);
+      this.startOperation(game, now, 'agentRememberConversation', {
+        worldId: game.worldId,
+        playerId: this.playerId,
+        agentId: this.id,
+        conversationId: this.toRemember,
+      });
+      delete this.toRemember;
+      return;
+    }
+    if (conversation && member) {
+      const [otherPlayerId] = [...conversation.participants.entries()].find(
+        ([id]) => id !== player.id,
+      )!;
+      const otherPlayer = game.world.players.get(otherPlayerId)!;
+      const hasHumanParticipant = conversationHasHumanParticipant(
+        [...conversation.participants.keys()].map((participantId) =>
+          game.world.players.get(participantId),
+        ),
+      );
+      if (member.status.kind === 'invited') {
+        // Accept a conversation with another agent with some probability and with
+        // a human unconditionally.
+        if (otherPlayer.human || Math.random() < INVITE_ACCEPT_PROBABILITY) {
+          console.log(`Agent ${player.id} accepting invite from ${otherPlayer.id}`);
+          conversation.acceptInvite(game, now, player);
+          // Stop moving so we can start walking towards the other player.
+          if (player.pathfinding) {
+            delete player.pathfinding;
+          }
+        } else {
+          console.log(`Agent ${player.id} rejecting invite from ${otherPlayer.id}`);
+          conversation.rejectInvite(game, now, player);
+        }
+        return;
+      }
+      if (member.status.kind === 'walkingOver') {
+        // Leave a conversation if we've been waiting for too long.
+        if (member.invited + INVITE_TIMEOUT < now) {
+          console.log(`Giving up on invite to ${otherPlayer.id}`);
+          conversation.leave(game, now, player);
+          return;
+        }
+
+        // Don't keep moving around if we're near enough.
+        const playerDistance = distance(player.position, otherPlayer.position);
+        if (playerDistance < CONVERSATION_DISTANCE) {
+          return;
+        }
+
+        // Keep moving towards the other player.
+        // If we're close enough to the player, just walk to them directly.
+        if (!player.pathfinding) {
+          let destination;
+          if (playerDistance < MIDPOINT_THRESHOLD) {
+            destination = {
+              x: Math.floor(otherPlayer.position.x),
+              y: Math.floor(otherPlayer.position.y),
+            };
+          } else {
+            destination = {
+              x: Math.floor((player.position.x + otherPlayer.position.x) / 2),
+              y: Math.floor((player.position.y + otherPlayer.position.y) / 2),
+            };
+          }
+          console.log(`Agent ${player.id} walking towards ${otherPlayer.id}...`, destination);
+          movePlayer(game, now, player, destination);
+        }
+        return;
+      }
+      if (member.status.kind === 'participating') {
+        const started = member.status.started;
+        if (conversation.isTyping && conversation.isTyping.playerId !== player.id) {
+          // Wait for the other player to finish typing.
+          return;
+        }
+        if (!conversation.lastMessage) {
+          const isInitiator = conversation.creator === player.id;
+          const awkwardDeadline = started + AWKWARD_CONVERSATION_TIMEOUT;
+          // Send the first message if we're the initiator or if we've been waiting for too long.
+          if (isInitiator || awkwardDeadline < now) {
+            // Grab the lock on the conversation and send a "start" message.
+            console.log(`${player.id} initiating conversation with ${otherPlayer.id}.`);
+            const messageUuid = crypto.randomUUID();
+            conversation.setIsTyping(now, player, messageUuid);
+            this.startOperation(game, now, 'agentGenerateMessage', {
+              worldId: game.worldId,
+              playerId: player.id,
+              agentId: this.id,
+              conversationId: conversation.id,
+              otherPlayerId: otherPlayer.id,
+              messageUuid,
+              type: 'start',
+            });
+            return;
+          } else {
+            // Wait on the other player to say something up to the awkward deadline.
+            return;
+          }
+        }
+        // See if the conversation has been going on too long and decide to leave.
+        const tooLongDeadline = started + MAX_CONVERSATION_DURATION;
+        if (
+          shouldUseHardConversationLimit({ hasHumanParticipant }) &&
+          (tooLongDeadline < now || conversation.numMessages > MAX_CONVERSATION_MESSAGES)
+        ) {
+          console.log(`${player.id} leaving conversation with ${otherPlayer.id}.`);
+          const messageUuid = crypto.randomUUID();
+          conversation.setIsTyping(now, player, messageUuid);
+          this.startOperation(game, now, 'agentGenerateMessage', {
+            worldId: game.worldId,
+            playerId: player.id,
+            agentId: this.id,
+            conversationId: conversation.id,
+            otherPlayerId: otherPlayer.id,
+            messageUuid,
+            type: 'leave',
+          });
+          return;
+        }
+        // Wait for the awkward deadline if we sent the last message.
+        if (conversation.lastMessage.author === player.id) {
+          if (!shouldAgentAutoContinueAfterOwnMessage({ hasHumanParticipant })) {
+            return;
+          }
+          const awkwardDeadline = conversation.lastMessage.timestamp + AWKWARD_CONVERSATION_TIMEOUT;
+          if (now < awkwardDeadline) {
+            return;
+          }
+        }
+        // Wait for a cooldown after the last message to simulate "reading" the message.
+        const messageCooldown = conversation.lastMessage.timestamp + MESSAGE_COOLDOWN;
+        if (now < messageCooldown) {
+          return;
+        }
+        // Grab the lock and send a message!
+        console.log(`${player.id} continuing conversation with ${otherPlayer.id}.`);
+        const messageUuid = crypto.randomUUID();
+        conversation.setIsTyping(now, player, messageUuid);
+        this.startOperation(game, now, 'agentGenerateMessage', {
+          worldId: game.worldId,
+          playerId: player.id,
+          agentId: this.id,
+          conversationId: conversation.id,
+          otherPlayerId: otherPlayer.id,
+          messageUuid,
+          type: 'continue',
+        });
+        return;
+      }
+    }
+  }
+
+  startOperation<Name extends keyof AgentOperations>(
+    game: Game,
+    now: number,
+    name: Name,
+    args: Omit<FunctionArgs<AgentOperations[Name]>, 'operationId'>,
+  ) {
+    if (this.inProgressOperation) {
+      throw new Error(
+        `Agent ${this.id} already has an operation: ${JSON.stringify(this.inProgressOperation)}`,
+      );
+    }
+    const operationId = game.allocId('operations');
+    console.log(`Agent ${this.id} starting operation ${name} (${operationId})`);
+    game.scheduleOperation(name, { operationId, ...args } as any);
+    this.inProgressOperation = {
+      name,
+      operationId,
+      started: now,
+    };
+  }
+
+  serialize(): SerializedAgent {
+    return {
+      id: this.id,
+      playerId: this.playerId,
+      toRemember: this.toRemember,
+      lastConversation: this.lastConversation,
+      lastInviteAttempt: this.lastInviteAttempt,
+      inProgressOperation: this.inProgressOperation,
+    };
+  }
+}
+
+export function shouldStartAgentDoSomething({
+  hasConversation,
+  doingActivity,
+  hasPathfinding,
+  recentlyAttemptedInvite,
+}: {
+  hasConversation: boolean;
+  doingActivity: boolean;
+  hasPathfinding: boolean;
+  recentlyAttemptedInvite: boolean;
+}) {
+  return (
+    !hasConversation &&
+    !doingActivity &&
+    (!hasPathfinding || !recentlyAttemptedInvite)
+  );
+}
+
+export function isHumanApproachingTarget(
+  targetPlayerId: string,
+  targetPosition: { x: number; y: number },
+  players: Iterable<{
+    id: string;
+    human?: string;
+    position: { x: number; y: number };
+    pathfinding?: {
+      destination: { x: number; y: number };
+      approachTargetPlayerId?: string;
+    };
+  }>,
+) {
+  for (const candidate of players) {
+    if (
+      candidate.id !== targetPlayerId &&
+      Boolean(candidate.human) &&
+      (distance(candidate.position, targetPosition) < CONVERSATION_DISTANCE ||
+        candidate.pathfinding?.approachTargetPlayerId === targetPlayerId ||
+        (candidate.pathfinding !== undefined &&
+          distance(candidate.pathfinding.destination, targetPosition) <
+            MIDPOINT_THRESHOLD))
+    ) {
+      return true;
+    }
+  }
+  return false;
+}
+
+export const serializedAgent = {
+  id: agentId,
+  playerId: playerId,
+  toRemember: v.optional(conversationId),
+  lastConversation: v.optional(v.number()),
+  lastInviteAttempt: v.optional(v.number()),
+  inProgressOperation: v.optional(
+    v.object({
+      name: v.string(),
+      operationId: v.string(),
+      started: v.number(),
+    }),
+  ),
+};
+export type SerializedAgent = ObjectType<typeof serializedAgent>;
+
+type AgentOperations = typeof internal.aiTown.agentOperations;
+
+export async function runAgentOperation(ctx: MutationCtx, operation: string, args: any) {
+  let reference;
+  switch (operation) {
+    case 'agentRememberConversation':
+      reference = internal.aiTown.agentOperations.agentRememberConversation;
+      break;
+    case 'agentGenerateMessage':
+      reference = internal.aiTown.agentOperations.agentGenerateMessage;
+      break;
+    case 'agentDoSomething':
+      reference = internal.aiTown.agentOperations.agentDoSomething;
+      break;
+    default:
+      throw new Error(`Unknown operation: ${operation}`);
+  }
+  await ctx.scheduler.runAfter(0, reference, args);
+}

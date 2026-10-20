@@ -1,0 +1,48 @@
+{
+  "portrait": {
+    "sourceSize": [
+      1254,
+      1254
+    ],
+    "sourceMode": "RGB",
+    "preparedMode": "RGBA",
+    "nativeSize": [
+      64,
+      64
+    ],
+    "nativeOpaqueColors": 16,
+    "nativeBounds": [
+      3,
+      4,
+      61,
+      61
+    ],
+    "alphaRange": [
+      0,
+      255
+    ]
+  },
+  "map-sprite": {
+    "sourceSize": [
+      1254,
+      1254
+    ],
+    "sourceMode": "RGB",
+    "preparedMode": "RGBA",
+    "nativeSize": [
+      48,
+      48
+    ],
+    "nativeOpaqueColors": 14,
+    "nativeBounds": [
+      8,
+      2,
+      43,
+      47
+    ],
+    "alphaRange": [
+      0,
+      255
+    ]
+  }
+}

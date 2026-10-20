@@ -1,0 +1,92 @@
+.gq-welcome {
+  display: grid;
+  justify-items: center;
+  gap: 14px;
+  padding: 10px 16px 24px;
+  color: #48321f;
+  text-align: center;
+}
+.gq-welcome-art {
+  width: 180px;
+  height: 180px;
+  position: relative;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+}
+.gq-welcome-setting {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  image-rendering: pixelated;
+}
+.gq-welcome-pet {
+  position: absolute;
+  width: 68%;
+  height: 75%;
+  top: 4%;
+  left: 16%;
+  object-fit: contain;
+  image-rendering: pixelated;
+}
+.gq-welcome-art .goldie-portrait {
+  width: 96px;
+  height: 96px;
+}
+.gq-welcome-copy {
+  max-width: 480px;
+  display: grid;
+  justify-items: center;
+  gap: 12px;
+}
+.gq-welcome-eyebrow {
+  font-size: 12px;
+  color: #88673d;
+  letter-spacing: 0.08em;
+}
+.gq-welcome h2 {
+  font-size: 24px;
+  font-weight: 800;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+  margin: 0;
+}
+.gq-welcome p {
+  font-size: 15px;
+  line-height: 1.8;
+  margin: 0;
+}
+.gq-welcome .gq-primary {
+  min-height: 44px;
+  margin-top: 8px;
+}
+.gq-welcome-rewards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.gq-journal--welcome {
+  width: min(660px, 100%);
+}
+.gq-pending-rewards {
+  color: #88673d;
+  font-size: 12px;
+  white-space: nowrap;
+}
+@media (max-width: 700px) {
+  .gq-welcome {
+    padding: 6px 4px 16px;
+    gap: 10px;
+  }
+  .gq-welcome-art {
+    width: 160px;
+    height: 160px;
+  }
+  .gq-welcome h2 {
+    font-size: 21px;
+  }
+  .gq-welcome p {
+    font-size: 14px;
+  }
+}

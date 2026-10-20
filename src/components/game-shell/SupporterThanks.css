@@ -1,0 +1,382 @@
+.supporter-thanks {
+  color: #302319;
+  padding: 4px 4px 0;
+}
+.supporter-thanks h2 {
+  margin: 0 0 14px;
+  font-size: 18px;
+  font-weight: 700;
+}
+.partner-carousel {
+  position: relative;
+}
+.partner-business-contact {
+  --partner-contact-ink: #493a2b;
+  --partner-contact-paper: #fff9dc;
+  position: absolute;
+  right: 8px;
+  bottom: 6px;
+  width: max-content;
+  max-width: calc(100% - 16px);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 24px;
+  align-items: center;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #f4eedc;
+  text-shadow: 0 1px 2px rgba(36, 20, 13, 0.7);
+  font-size: 8px;
+  font-weight: 400;
+  line-height: 12px;
+  text-align: left;
+}
+.partner-business-name,
+.partner-business-text {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  user-select: text;
+  white-space: nowrap;
+}
+.partner-business-name {
+  grid-column: 1 / -1;
+  padding: 0;
+}
+.partner-business-text strong {
+  font-weight: 400;
+}
+.partner-business-contact button {
+  flex-shrink: 0;
+  display: grid;
+  align-items: center;
+  justify-items: end;
+  padding: 0;
+  width: 24px;
+  height: 24px;
+  border: 0;
+  border-radius: 3px;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+.partner-business-contact button svg {
+  filter: drop-shadow(0 1px 1px #24140d);
+}
+.partner-business-contact button:hover {
+  background: transparent;
+  color: #fff;
+}
+.partner-business-contact button:focus-visible {
+  outline: 3px solid #2d6f91;
+  outline-offset: 2px;
+}
+.partner-business-text::selection,
+.partner-business-text ::selection {
+  background: #493a2b;
+  color: #fff9dc;
+}
+.partner-business-status:not(:empty) {
+  position: absolute;
+  right: 0;
+  bottom: calc(100% + 4px);
+  padding: 5px 8px;
+  max-width: 100%;
+  border-radius: 3px;
+  background: var(--partner-contact-ink);
+  color: var(--partner-contact-paper);
+  font-size: 12px;
+}
+.partner-poster-link {
+  display: block;
+  position: relative;
+  aspect-ratio: 3 / 1;
+  overflow: hidden;
+  background: #f0e5cb;
+  color: #302319;
+  border: 1px solid #bdae90;
+  border-radius: 4px;
+  text-decoration: none;
+}
+.partner-poster {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.partner-poster-loading {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  font-size: 13px;
+  color: #695742;
+  pointer-events: none;
+}
+.partner-logo {
+  position: absolute;
+  right: 6%;
+  top: 25%;
+  width: 28%;
+  height: 30%;
+  object-fit: contain;
+}
+.partner-poster-fallback {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 5%;
+  max-width: 64%;
+}
+.partner-poster-fallback strong {
+  font-size: clamp(16px, 2.5vw, 28px);
+}
+.partner-poster-fallback span,
+.partner-poster-fallback p {
+  font-size: clamp(11px, 1.6vw, 16px);
+  margin: 0;
+}
+.partner-carousel-controls {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  color: #fffdf5;
+}
+.partner-carousel-controls button {
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  border: 0;
+  border-radius: 4px;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+.partner-carousel-dot span {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #fffdf5;
+  border: 1px solid #493a2b;
+}
+.partner-carousel-dot[aria-current='true'] span,
+.partner-carousel-dot:hover span {
+  width: 10px;
+  height: 10px;
+  background: #493a2b;
+  border: 2px solid #fffdf5;
+  outline: 1px solid #493a2b;
+}
+.partner-carousel-pause svg {
+  fill: currentColor;
+  filter: drop-shadow(0 1px 1px #302319);
+}
+@media (max-width: 359px) {
+  .partner-carousel-controls button {
+    width: 32px;
+  }
+}
+@media (max-width: 600px) {
+  .partner-carousel-with-contact {
+    padding-bottom: 32px;
+  }
+  .partner-carousel-with-contact .partner-business-contact {
+    bottom: 38px;
+  }
+  .partner-carousel-with-contact .partner-carousel-controls button {
+    height: 32px;
+  }
+}
+.partner-poster-link:focus-visible,
+.partner-carousel-controls button:focus-visible,
+.partner-stats button:focus-visible {
+  outline: 3px solid #2d6f91;
+  outline-offset: 3px;
+}
+.partner-stats {
+  margin: 18px 4px 0;
+  color: #493a2b;
+  border-top: 1px solid #caba9a;
+  border-bottom: 1px solid #caba9a;
+}
+.partner-stats-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 54px;
+}
+.partner-stats-values {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px 24px;
+  font-size: 13px;
+}
+.partner-stats strong {
+  font-size: 16px;
+  font-weight: 600;
+  color: #302319;
+  font-variant-numeric: tabular-nums;
+  margin-left: 5px;
+}
+.partner-stats button {
+  min-width: 58px;
+  min-height: 44px;
+  border: none;
+  background: transparent;
+  font-size: 13px;
+  cursor: pointer;
+  color: #493a2b;
+  flex-shrink: 0;
+}
+.partner-stats button:hover {
+  text-decoration: underline;
+}
+.partner-metric-details {
+  padding: 0 0 12px;
+  font-size: 12px;
+}
+.partner-metric-details p {
+  margin: 8px 0;
+  color: #695742;
+  line-height: 1.6;
+}
+.partner-metric-details table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+.partner-metric-details th,
+.partner-metric-details td {
+  padding: 10px 4px;
+  text-align: right;
+  border-bottom: 1px solid #d4c6ab;
+}
+.partner-metric-details th:first-child {
+  text-align: left;
+  font-weight: 500;
+}
+.partner-stats-status {
+  padding: 14px 4px;
+  font-size: 13px;
+  color: #695742;
+}
+.partner-contact-footer {
+  position: relative;
+  padding: 14px 4px 0;
+  display: block;
+  justify-content: space-between;
+  gap: 16px;
+}
+.partner-contact-footer .board-contacts {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  min-width: 0;
+  flex: 1;
+}
+.partner-contact-footer .board-contacts h2 {
+  font-size: 14px;
+  margin: 0 0 10px;
+}
+.partner-contact-footer .board-contact-methods {
+  gap: 18px;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+}
+.partner-contact-footer .board-contact-copy h3 {
+  display: block;
+  font-size: 13px;
+}
+.partner-contact-footer .board-contact-icon {
+  width: 26px;
+  height: 26px;
+}
+.partner-contact-footer .board-contact-method {
+  align-items: center;
+  gap: 10px;
+}
+.partner-contact-footer .board-contact-method + .board-contact-method {
+  border: 0;
+  padding: 0;
+}
+.partner-contact-footer .board-contact-wechat summary {
+  gap: 10px;
+  min-height: 48px;
+}
+.partner-contact-footer .board-contact-copy strong {
+  font-size: 13px;
+}
+.partner-contact-footer .board-contact-qr {
+  padding: 14px 0 0;
+  border-top: 1px solid #cfbb95;
+}
+.partner-contact-footer .board-contact-qr img {
+  width: min(100%, 320px);
+  height: auto;
+  border-radius: 3px;
+}
+.partner-contact-footer .board-contact-qr > a:first-child {
+  display: block;
+  width: min(100%, 320px);
+}
+.partner-contact-footer .board-contact-expiry {
+  color: #695742;
+  font-size: 11px;
+}
+@media (max-width: 600px) {
+  .partner-carousel:not(.partner-carousel-with-contact) .partner-carousel-controls {
+    position: static;
+    transform: none;
+    width: max-content;
+    margin: 6px auto 0;
+    color: #493a2b;
+  }
+  .partner-carousel:not(.partner-carousel-with-contact) .partner-carousel-controls button {
+    width: 44px;
+    height: 44px;
+  }
+  .partner-contact-footer .board-contact-methods {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+  }
+  .partner-contact-footer .board-contact-qr-toggle {
+    margin-left: 0;
+  }
+  .partner-contact-footer {
+    display: block;
+  }
+  .supporter-thanks {
+    padding: 0;
+  }
+  .supporter-thanks h2 {
+    font-size: 16px;
+    margin-bottom: 10px;
+  }
+  .partner-stats {
+    margin: 12px 0 0;
+  }
+  .partner-stats-values {
+    gap: 6px 14px;
+    font-size: 12px;
+  }
+  .partner-stats strong {
+    font-size: 14px;
+    margin-left: 3px;
+  }
+  .partner-poster-fallback {
+    gap: 3px;
+    padding: 3%;
+  }
+  .partner-poster-fallback p {
+    display: none;
+  }
+  .partner-metric-details table {
+    font-size: 11px;
+  }
+}

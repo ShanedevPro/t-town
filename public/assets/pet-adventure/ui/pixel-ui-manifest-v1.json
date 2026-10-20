@@ -1,0 +1,315 @@
+{
+  "tool": "built-in imagegen",
+  "revision": "v1",
+  "atlas": "pixel-ui-atlas-v1.png",
+  "atlasSize": [
+    1448,
+    1086
+  ],
+  "cellSize": [
+    362,
+    362
+  ],
+  "grid": [
+    4,
+    3
+  ],
+  "entries": [
+    {
+      "name": "energy",
+      "file": "energy.png",
+      "size": [
+        128,
+        128
+      ],
+      "cell": {
+        "left": 0,
+        "top": 0,
+        "width": 362,
+        "height": 362
+      },
+      "crop": {
+        "left": 121,
+        "top": 95,
+        "width": 178,
+        "height": 257
+      }
+    },
+    {
+      "name": "mood",
+      "file": "mood.png",
+      "size": [
+        128,
+        128
+      ],
+      "cell": {
+        "left": 362,
+        "top": 0,
+        "width": 362,
+        "height": 362
+      },
+      "crop": {
+        "left": 74,
+        "top": 110,
+        "width": 242,
+        "height": 224
+      }
+    },
+    {
+      "name": "knowledge",
+      "file": "knowledge.png",
+      "size": [
+        128,
+        128
+      ],
+      "cell": {
+        "left": 724,
+        "top": 0,
+        "width": 362,
+        "height": 362
+      },
+      "crop": {
+        "left": 44,
+        "top": 95,
+        "width": 264,
+        "height": 262
+      }
+    },
+    {
+      "name": "charm",
+      "file": "charm.png",
+      "size": [
+        128,
+        128
+      ],
+      "cell": {
+        "left": 1086,
+        "top": 0,
+        "width": 362,
+        "height": 362
+      },
+      "crop": {
+        "left": 34,
+        "top": 93,
+        "width": 255,
+        "height": 251
+      }
+    },
+    {
+      "name": "creativity",
+      "file": "creativity.png",
+      "size": [
+        128,
+        128
+      ],
+      "cell": {
+        "left": 0,
+        "top": 362,
+        "width": 362,
+        "height": 362
+      },
+      "crop": {
+        "left": 70,
+        "top": 82,
+        "width": 262,
+        "height": 229
+      }
+    },
+    {
+      "name": "train",
+      "file": "train.png",
+      "size": [
+        128,
+        128
+      ],
+      "cell": {
+        "left": 362,
+        "top": 362,
+        "width": 362,
+        "height": 362
+      },
+      "crop": {
+        "left": 87,
+        "top": 61,
+        "width": 218,
+        "height": 262
+      }
+    },
+    {
+      "name": "wallet",
+      "file": "wallet.png",
+      "size": [
+        128,
+        128
+      ],
+      "cell": {
+        "left": 724,
+        "top": 362,
+        "width": 362,
+        "height": 362
+      },
+      "crop": {
+        "left": 61,
+        "top": 62,
+        "width": 232,
+        "height": 268
+      }
+    },
+    {
+      "name": "clock",
+      "file": "clock.png",
+      "size": [
+        128,
+        128
+      ],
+      "cell": {
+        "left": 1086,
+        "top": 362,
+        "width": 362,
+        "height": 362
+      },
+      "crop": {
+        "left": 37,
+        "top": 69,
+        "width": 250,
+        "height": 250
+      }
+    },
+    {
+      "name": "moon",
+      "file": "moon.png",
+      "size": [
+        128,
+        128
+      ],
+      "cell": {
+        "left": 0,
+        "top": 724,
+        "width": 362,
+        "height": 362
+      },
+      "crop": {
+        "left": 77,
+        "top": 19,
+        "width": 257,
+        "height": 265
+      }
+    },
+    {
+      "name": "chat",
+      "file": "chat.png",
+      "size": [
+        128,
+        128
+      ],
+      "cell": {
+        "left": 362,
+        "top": 724,
+        "width": 362,
+        "height": 362
+      },
+      "crop": {
+        "left": 68,
+        "top": 45,
+        "width": 257,
+        "height": 226
+      }
+    },
+    {
+      "name": "edit",
+      "file": "edit.png",
+      "size": [
+        128,
+        128
+      ],
+      "cell": {
+        "left": 724,
+        "top": 724,
+        "width": 362,
+        "height": 362
+      },
+      "crop": {
+        "left": 52,
+        "top": 30,
+        "width": 239,
+        "height": 250
+      }
+    },
+    {
+      "name": "sun",
+      "file": "sun.png",
+      "size": [
+        128,
+        128
+      ],
+      "cell": {
+        "left": 1086,
+        "top": 724,
+        "width": 362,
+        "height": 362
+      },
+      "crop": {
+        "left": 34,
+        "top": 19,
+        "width": 263,
+        "height": 263
+      }
+    },
+    {
+      "name": "ground",
+      "file": "ground.png",
+      "size": [
+        720,
+        180
+      ],
+      "crop": {
+        "left": 126,
+        "top": 267,
+        "width": 1796,
+        "height": 283
+      }
+    },
+    {
+      "name": "ring",
+      "file": "ring.png",
+      "size": [
+        288,
+        96
+      ],
+      "crop": {
+        "left": 617,
+        "top": 299,
+        "width": 842,
+        "height": 233
+      }
+    },
+    {
+      "name": "coin",
+      "file": "coin.png",
+      "size": [
+        128,
+        128
+      ],
+      "crop": {
+        "left": 269,
+        "top": 231,
+        "width": 714,
+        "height": 780
+      }
+    },
+    {
+      "name": "naming-rays",
+      "file": "naming-rays.png",
+      "size": [
+        512,
+        512
+      ],
+      "crop": {
+        "left": 92,
+        "top": 82,
+        "width": 1071,
+        "height": 1064
+      }
+    }
+  ]
+}

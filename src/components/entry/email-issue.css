@@ -1,0 +1,271 @@
+.email-help-toggle {
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  margin: -4px 0;
+  padding: 0;
+  color: #65412a;
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+}
+.email-help-toggle:hover,
+.email-help-toggle[aria-expanded='true'] {
+  color: #24140d;
+  background: rgb(255 249 220 / 65%);
+}
+.email-help-toggle:focus-visible {
+  outline: 2px solid #65412a;
+  outline-offset: 2px;
+}
+.email-help-panel {
+  position: absolute;
+  z-index: 30;
+  top: 28px;
+  left: 0;
+  width: min(100%, 360px);
+  padding: 14px 16px 10px;
+  border: 2px solid #65412a;
+  background: #fff9dc;
+  box-shadow: 4px 4px 0 rgb(91 56 35 / 35%);
+  color: #3a2918;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.6;
+}
+.email-help-panel p {
+  margin: 0 0 8px;
+}
+.email-issue-modal-open {
+  overflow: hidden;
+}
+.email-issue-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background: rgb(18 16 11 / 52%);
+  overflow-y: auto;
+}
+.email-issue-dialog {
+  --issue-ink: #241a10;
+  --issue-paper: #fff2c9;
+  --issue-line: #3a2918;
+  --issue-green: #2e7851;
+  width: min(100%, 540px);
+  max-height: calc(100dvh - 48px);
+  margin: auto;
+  overflow-y: auto;
+  color: var(--issue-ink);
+  background: #f4dda2;
+  border: 3px solid var(--issue-line);
+  padding: 8px;
+  outline: none;
+  box-shadow:
+    4px 0 0 var(--issue-line),
+    -4px 0 0 var(--issue-line),
+    0 4px 0 var(--issue-line),
+    0 -4px 0 var(--issue-line),
+    10px 10px 0 #583a21;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+}
+.email-issue-surface {
+  border: 2px solid var(--issue-line);
+  background: var(--issue-paper);
+  padding: 24px;
+}
+.email-issue-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+.email-issue-header h2 {
+  margin: 0;
+  font-size: 27px;
+  font-weight: 800;
+  line-height: 1.3;
+}
+.email-issue-close,
+.email-issue-copy {
+  display: grid;
+  place-items: center;
+  min-width: 44px;
+  min-height: 44px;
+  border: 2px solid var(--issue-line);
+  background: #fff8de;
+  color: var(--issue-ink);
+  box-shadow: 2px 2px 0 #ae9470;
+  font-weight: 700;
+  cursor: pointer;
+}
+.email-issue-close {
+  flex-shrink: 0;
+}
+.email-issue-close svg {
+  width: 24px;
+  height: 24px;
+  shape-rendering: crispEdges;
+}
+.email-issue-description {
+  margin: 16px 0 20px;
+  color: #5c4831;
+}
+.email-issue-summary {
+  margin: 0 0 24px;
+  padding: 16px;
+  background: #f7e5b8;
+  display: grid;
+  gap: 10px;
+}
+.email-issue-summary > div {
+  display: grid;
+  grid-template-columns: 100px minmax(0, 1fr);
+  gap: 12px;
+}
+.email-issue-summary dt {
+  font-weight: 650;
+}
+.email-issue-summary dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+  font-weight: 600;
+}
+.email-issue-form {
+  display: grid;
+  gap: 10px;
+}
+.email-issue-form label {
+  font-weight: 650;
+}
+.email-issue-form textarea {
+  width: 100%;
+  min-height: 104px;
+  resize: vertical;
+  padding: 12px;
+  border: 2px solid var(--issue-line);
+  background: #fff9df;
+  color: var(--issue-ink);
+  font: inherit;
+  line-height: 1.6;
+}
+.email-issue-form textarea::placeholder {
+  color: #7b705e;
+  opacity: 1;
+}
+.email-issue-submit {
+  width: 100%;
+  min-height: 50px;
+  margin-top: 10px;
+  padding: 10px 16px;
+  border: 2px solid var(--issue-line);
+  background: var(--issue-green);
+  color: #fff9e6;
+  box-shadow:
+    inset 0 3px 0 #5b9c74,
+    inset 0 -3px 0 #215a3c,
+    2px 2px 0 #ae9470;
+  font: inherit;
+  font-weight: 750;
+  cursor: pointer;
+  clip-path: polygon(
+    5px 0,
+    calc(100% - 5px) 0,
+    calc(100% - 5px) 3px,
+    100% 3px,
+    100% calc(100% - 3px),
+    calc(100% - 5px) calc(100% - 3px),
+    calc(100% - 5px) 100%,
+    5px 100%,
+    5px calc(100% - 3px),
+    0 calc(100% - 3px),
+    0 3px,
+    5px 3px
+  );
+}
+.email-issue-submit:hover {
+  background: #286d48;
+}
+.email-issue-submit:disabled {
+  cursor: wait;
+  opacity: 0.7;
+}
+.email-issue-dialog button:focus-visible,
+.email-issue-form textarea:focus-visible {
+  outline: 3px solid #b68418;
+  outline-offset: 3px;
+}
+.email-issue-error {
+  margin: 0;
+  color: #9e362b;
+  font-size: 14px;
+}
+.email-issue-success {
+  padding: 4px 0;
+}
+.email-issue-success p {
+  color: #245b3e;
+  font-weight: 650;
+}
+.email-issue-footer {
+  border-top: 2px solid #b8a47d;
+  margin-top: 24px;
+  padding-top: 14px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: end;
+  gap: 10px;
+  font-size: 14px;
+}
+.email-issue-footer p {
+  margin: 0 0 2px;
+}
+.email-issue-address {
+  overflow-wrap: anywhere;
+  user-select: text;
+  font-weight: 600;
+}
+.email-issue-copy {
+  padding: 6px 12px;
+  font: inherit;
+  font-weight: 650;
+}
+.email-issue-copy-message {
+  grid-column: 1/-1;
+  color: #5c4831;
+}
+@media (max-width: 600px) {
+  .email-issue-overlay {
+    padding: 16px;
+  }
+  .email-issue-dialog {
+    max-height: calc(100dvh - 32px);
+    padding: 5px;
+  }
+  .email-issue-surface {
+    padding: 18px 14px;
+  }
+  .email-issue-header h2 {
+    font-size: 23px;
+  }
+  .email-issue-summary {
+    padding: 12px;
+  }
+  .email-issue-summary > div {
+    grid-template-columns: 78px minmax(0, 1fr);
+    gap: 8px;
+  }
+  .email-issue-footer {
+    font-size: 13px;
+  }
+}

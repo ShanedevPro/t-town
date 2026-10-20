@@ -1,0 +1,1153 @@
+/* Reference 02/09. These tokens and controls belong only to Contacts. */
+.qq-contacts-dialog,
+.qq-supporting-dialog,
+.qq-confirm-dialog {
+  --chat-ink: #17202b;
+  --chat-muted: #7d8390;
+  --chat-paper: #fffdf5;
+  --chat-line: #cec3ac;
+  --chat-selection: #cce7fb;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei',
+    sans-serif;
+  font-weight: 400;
+  color: var(--chat-ink);
+}
+.qq-contacts-dialog {
+  width: calc(100% - 92px) !important;
+}
+.ttown-contacts-modal {
+  height: calc(var(--qq-viewport-height, 100dvh) - 112px);
+  max-height: 1100px;
+  border: 2px solid #493323 !important;
+  background: var(--chat-paper) !important;
+  box-shadow: 0 4px 14px #0003 !important;
+}
+.ttown-contacts-modal .ttown-dialog-header,
+.qq-supporting-modal .ttown-dialog-header {
+  height: 60px;
+  min-height: 60px;
+  padding: 6px 18px;
+  background: #71492e;
+  border-bottom: 1px solid #513722;
+}
+.ttown-contacts-modal .ttown-dialog-header > b,
+.qq-supporting-modal .ttown-dialog-header > b {
+  font-size: 26px;
+  font-weight: 500;
+  text-shadow: none;
+}
+.ttown-contacts-modal .ttown-dialog-header > [data-testid='webgame-modal-close'],
+.qq-supporting-modal .ttown-dialog-header > [data-testid='webgame-modal-close'] {
+  border: 1px solid #e6a294;
+  background: #a74636;
+  box-shadow:
+    0 0 0 1px #513729,
+    inset 0 0 0 1px #bf6752;
+  font-weight: 400;
+}
+.ttown-contacts-modal .ttown-contacts-body {
+  padding: 12px 20px 12px 14px;
+  background: var(--chat-paper);
+}
+.ttown-contacts-layout {
+  grid-template-columns: minmax(0, 21fr) minmax(0, 54fr) minmax(0, 25fr);
+  gap: 12px;
+}
+.ttown-contacts-modal .webgame-contact-roster,
+.ttown-contacts-modal .webgame-contact-detail {
+  background: var(--chat-paper);
+  border: 1px solid var(--chat-line);
+}
+.ttown-contacts-modal .webgame-contact-roster-item,
+.ttown-contacts-modal .goldie-contact {
+  min-height: 69px;
+  padding: 8px;
+  gap: 10px;
+  border-bottom: 1px solid #e2d8c4;
+}
+.ttown-contacts-modal .webgame-contact-roster-item[aria-pressed='true'] {
+  background: var(--chat-selection);
+  box-shadow: none;
+}
+.ttown-contacts-modal .webgame-contact-roster-item b,
+.ttown-contacts-modal .goldie-contact b {
+  font-size: 17px;
+}
+.ttown-contacts-modal .webgame-contact-roster-item span > span,
+.ttown-contacts-modal .goldie-contact small {
+  font-size: 14px;
+  color: #292b2d;
+}
+.ttown-contact-preview {
+  display: none;
+}
+.qq-face {
+  padding: 0;
+  border: 1px solid #bda985;
+  background: #f5e8cc;
+}
+.ttown-chat-heading {
+  background: var(--chat-paper);
+  border-color: var(--chat-line);
+}
+.ttown-chat-header {
+  min-height: 80px;
+  padding: 9px 12px;
+}
+.ttown-chat-header .qq-face {
+  width: 62px;
+  height: 62px;
+}
+.qq-chat-identity {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: 12px;
+}
+.qq-chat-identity > div {
+  min-width: 0;
+}
+.qq-chat-identity b {
+  display: block;
+  font-size: 20px;
+  line-height: 1.35;
+}
+.qq-chat-identity span {
+  display: block;
+  margin-top: 4px;
+  font-size: 16px;
+  color: #413a31;
+  line-height: 1.4;
+}
+.ttown-chat-icon-button {
+  width: 48px;
+  height: 48px;
+  min-width: 44px;
+  border: 1px solid var(--chat-line);
+  background: #fffdf5;
+  box-shadow: inset 1px 1px #fff;
+}
+.ttown-chat-icon-button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+.ttown-chat-transcript {
+  padding: 25px 20px;
+}
+.qq-mobile-date {
+  display: flex;
+}
+.ttown-chat-time-separator {
+  margin: 3px 0 21px;
+  color: #858b98;
+  font-size: 16px;
+  gap: 22px;
+}
+.ttown-chat-time-separator::before,
+.ttown-chat-time-separator::after {
+  background: #d4d6d9;
+  height: 1px;
+}
+.ttown-chat-row {
+  margin-bottom: 25px;
+}
+.qq-message-meta {
+  font-size: 19px;
+  gap: 12px;
+}
+.qq-message-meta strong {
+  color: #1671b9;
+  font-weight: 600;
+}
+.qq-message-meta[data-player='true'] strong {
+  color: #297426;
+}
+.qq-message-meta time {
+  font-size: 16px;
+  color: #858b98;
+}
+.ttown-contacts-modal .webgame-contact-message-bubble {
+  margin-top: 4px;
+  font-size: 19px;
+  line-height: 1.55;
+  color: #17202b;
+}
+.ttown-chat-composer {
+  background: var(--chat-paper);
+}
+.qq-composer-toolbar {
+  height: 50px;
+  min-height: 50px;
+  padding: 3px 8px;
+  border-color: var(--chat-line);
+}
+.qq-composer-toolbar > button,
+.ttown-contacts-modal .ttown-expression-trigger {
+  min-height: 44px;
+  font-size: 16px;
+  gap: 10px;
+}
+.qq-composer-toolbar svg {
+  width: 24px;
+  height: 24px;
+}
+.qq-composer-toolbar > button:disabled {
+  opacity: 0.4;
+}
+.ttown-chat-input-row {
+  padding: 8px 10px 0;
+}
+.ttown-chat-input {
+  height: 116px;
+  min-height: 116px;
+  max-height: 116px;
+  padding: 10px;
+  background: #fffefa;
+  border-color: #bfb8aa;
+  box-shadow: none;
+  font-size: 18px;
+}
+.ttown-chat-input:disabled {
+  background: #fcfbf7;
+  color: #90939b;
+}
+.qq-composer-footer {
+  height: 56px;
+  padding: 6px 10px;
+}
+.qq-send-hint {
+  margin-right: auto;
+  font-size: 11px;
+}
+.qq-character-count {
+  font-size: 14px;
+}
+.qq-button,
+.qq-raised,
+.ttown-chat-send.webgame-pixel-button {
+  min-height: 44px;
+  padding: 8px 24px;
+  border: 1px solid #b5a58a;
+  border-radius: 2px;
+  background: #fffaf0;
+  color: #302c26;
+  font-size: 16px;
+  font-weight: 400;
+  box-shadow:
+    inset 0 1px 0 #fff,
+    inset 0 -1px 0 #e3dac7;
+  font-family: inherit;
+}
+.qq-button-primary,
+.ttown-chat-send.webgame-pixel-button {
+  background: #4f92c7;
+  border-color: #2e6fa4;
+  color: white;
+  box-shadow:
+    inset 0 1px 0 #a5ccec,
+    inset 0 -1px 0 #377cae;
+}
+.qq-button.qq-button-danger {
+  color: white;
+  background: #b84e3d;
+  border-color: #8b392d;
+  box-shadow:
+    inset 0 1px #df9e8e,
+    inset 0 -1px #9d3f30;
+}
+.qq-before-break {
+  display: none;
+}
+.qq-button:disabled,
+.ttown-chat-send:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+.qq-text-link {
+  min-height: 44px;
+  color: #477999;
+  font-size: 14px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.qq-before-chat {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  place-items: center;
+  overflow: auto;
+  text-align: center;
+  padding: 16px;
+}
+.qq-before-group {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 10px;
+}
+.qq-before-group p {
+  margin: 0;
+  font-size: 17px;
+  color: #7d8390;
+}
+.qq-before-group > .qq-button {
+  min-width: 142px;
+}
+.qq-inline-error {
+  color: #9c3d2f !important;
+  font-size: 14px;
+}
+.qq-archived-footer {
+  padding: 18px;
+  border-top: 1px solid var(--chat-line);
+  color: #777;
+  font-size: 14px;
+}
+.qq-archived-footer > div {
+  display: flex;
+  justify-content: flex-end;
+  gap: 16px;
+  margin-top: 10px;
+}
+.qq-showcase {
+  position: relative;
+  background: var(--chat-paper);
+  border: 1px solid var(--chat-line);
+}
+.qq-showcase-art {
+  border: 0;
+}
+.qq-showcase-art > img {
+  padding: 28px 4px 10px;
+}
+.qq-showcase-caption {
+  height: 72px;
+  flex-shrink: 0;
+  padding: 8px;
+}
+.qq-showcase-caption strong {
+  font-size: 18px;
+}
+.qq-showcase-caption p {
+  font-size: 15px;
+}
+.qq-supporting-overlay {
+  background: #302b1826 !important;
+  padding: 16px !important;
+}
+.qq-supporting-dialog {
+  max-width: 586px !important;
+}
+.qq-supporting-dialog:has(.qq-profile-modal) {
+  max-width: 456px !important;
+}
+.qq-supporting-dialog:has(.qq-history-modal) {
+  max-width: 690px !important;
+}
+.qq-supporting-modal {
+  border: 2px solid #543821 !important;
+  background: var(--chat-paper) !important;
+  box-shadow: 0 8px 20px #0004 !important;
+  color: var(--chat-ink);
+  font-size: 16px;
+}
+.qq-supporting-modal .ttown-dialog-header {
+  height: 54px;
+  min-height: 54px;
+  padding: 6px 16px;
+}
+.qq-supporting-modal .ttown-dialog-header > b {
+  font-size: 21px;
+}
+.qq-supporting-modal .ttown-modal-scroll {
+  padding: 20px 22px;
+  background: var(--chat-paper);
+  max-height: calc(var(--qq-viewport-height, 100dvh) - 160px);
+}
+.qq-support-back {
+  display: none;
+}
+.qq-support-identity {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #ded5c1;
+}
+.qq-support-identity strong {
+  font-size: 24px;
+  font-weight: 600;
+}
+.qq-support-identity span {
+  display: block;
+  margin-top: 4px;
+  font-size: 15px;
+}
+.qq-profile-content > .qq-support-identity .qq-face {
+  width: 112px;
+  height: 112px;
+}
+.qq-profile-facts {
+  margin: 16px 0;
+  display: grid;
+  gap: 10px;
+}
+.qq-profile-facts > div {
+  display: flex;
+  gap: 20px;
+}
+.qq-profile-facts dt {
+  width: 90px;
+  color: #757b82;
+}
+.qq-profile-facts dd {
+  margin: 0;
+}
+.qq-profile-content section {
+  border-top: 1px solid #ded5c1;
+  padding: 12px 0;
+}
+.qq-profile-content h3 {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0 0 6px;
+}
+.qq-profile-content p {
+  margin: 0;
+  line-height: 1.6;
+}
+.qq-support-description {
+  font-size: 14px;
+  line-height: 1.5;
+  color: #818790;
+  margin: 0 0 16px;
+}
+.qq-notebook-content > .qq-support-identity {
+  display: none;
+}
+.qq-notebook-label {
+  display: grid;
+  gap: 8px;
+  font-weight: 600;
+}
+.qq-notebook-label textarea {
+  width: 100%;
+  min-height: 142px;
+  resize: vertical;
+  padding: 10px 12px;
+  background: #fffefa;
+  border: 1px solid #bcb6aa;
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 1.6;
+}
+.qq-notebook-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  color: #828a95;
+  font-size: 13px;
+  margin-top: 10px;
+}
+.qq-support-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 16px;
+  margin-top: 18px;
+}
+.qq-profile-content > .qq-support-footer {
+  justify-content: center;
+}
+.qq-history-transcript {
+  max-height: 460px;
+  overflow: auto;
+  padding: 12px 0;
+}
+.qq-history-message {
+  margin: 0 0 20px;
+}
+.qq-history-message p {
+  line-height: 1.6;
+}
+.qq-confirm-dialog {
+  max-width: 420px !important;
+}
+.qq-end-confirm .ttown-modal-scroll {
+  padding: 16px 20px;
+}
+.qq-end-confirm p {
+  margin: 0 0 12px;
+}
+.qq-contacts-dialog :is(button, textarea, summary):focus-visible,
+.qq-supporting-dialog :is(button, textarea):focus-visible {
+  outline: 2px solid #4f92c7;
+  outline-offset: 2px;
+}
+.ttown-chat-popover.qq-expression-popover {
+  width: 315px;
+  max-width: calc(100vw - 24px);
+  border: 1px solid #b5a58a;
+  background: var(--chat-paper);
+  box-shadow: 0 3px 12px #0002;
+  padding: 10px;
+  gap: 4px;
+  --chat-paper: #fffdf5;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif;
+}
+.qq-expression-popover > div:first-child {
+  border-bottom: 1px solid #ded5c1;
+  margin-bottom: 4px;
+}
+.qq-expression-popover > div:first-child > button:not(.qq-expression-close) {
+  min-height: 36px;
+  background: transparent;
+  font-size: 16px;
+  font-weight: 400;
+}
+.qq-expression-popover > div:first-child > button[aria-pressed='true'] {
+  border-bottom: 2px solid #4f92c7;
+  color: #1671b9;
+}
+.qq-expression-grid {
+  border-top: 1px solid #e6e0d4;
+  border-left: 1px solid #e6e0d4;
+}
+.qq-expression-grid > button {
+  min-height: 54px;
+  border-right: 1px solid #e6e0d4;
+  border-bottom: 1px solid #e6e0d4;
+  font-size: 34px;
+}
+@media (max-width: 1023px) {
+  .qq-expression-popover > div:first-child > button:not(.qq-expression-close) {
+    min-height: 44px;
+  }
+  .qq-contacts-dialog,
+  .qq-supporting-dialog {
+    position: fixed;
+    top: var(--qq-viewport-top, 0);
+    left: var(--qq-viewport-left, 0);
+    width: var(--qq-viewport-width, 100vw) !important;
+    max-width: none !important;
+    height: var(--qq-viewport-height, 100dvh);
+  }
+  .qq-supporting-dialog:has(.qq-profile-modal),
+  .qq-supporting-dialog:has(.qq-history-modal) {
+    max-width: none !important;
+  }
+  .ttown-contacts-modal,
+  .qq-supporting-modal {
+    height: 100%;
+    max-height: none;
+    border: 1px solid #d5caba !important;
+    box-shadow: none !important;
+  }
+  .ttown-contacts-modal .ttown-dialog-header,
+  .qq-supporting-modal .ttown-dialog-header {
+    min-height: 44px;
+    height: 44px;
+    padding: 0 12px;
+    padding-top: env(safe-area-inset-top);
+    gap: 4px;
+  }
+  .ttown-contacts-modal .ttown-dialog-header > b,
+  .qq-supporting-modal .ttown-dialog-header > b {
+    font-size: 20px;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 47%;
+    max-width: 47%;
+    text-align: center;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .ttown-contacts-modal .ttown-dialog-header > [data-testid='webgame-modal-close'],
+  .qq-supporting-modal .ttown-dialog-header > [data-testid='webgame-modal-close'] {
+    width: 28px;
+    min-width: 44px;
+    height: 36px;
+    min-height: 44px;
+    font-size: 20px;
+    padding: 0;
+    margin-left: auto;
+  }
+  .qq-mobile-back,
+  .qq-support-back {
+    display: flex;
+    align-items: center;
+    gap: 2px;
+    min-height: 44px;
+    font-size: 15px;
+    font-weight: 400;
+    color: #fff;
+    z-index: 1;
+    max-width: 28%;
+    white-space: nowrap;
+  }
+  .qq-support-back > svg {
+    flex-shrink: 0;
+  }
+  .ttown-contacts-modal .ttown-contacts-body {
+    padding: 0;
+  }
+  .qq-mobile-title {
+    font-size: 20px;
+  }
+  .ttown-contacts-modal .webgame-contact-roster-item,
+  .ttown-contacts-modal .goldie-contact {
+    min-height: 70px;
+    padding: 7px 14px;
+    grid-template-columns: 54px minmax(0, 1fr);
+    gap: 14px;
+  }
+  .ttown-contacts-modal .webgame-contact-roster-item .qq-face,
+  .ttown-contacts-modal .goldie-contact .goldie-portrait {
+    width: 54px;
+    height: 54px;
+  }
+  .ttown-chat-heading {
+    margin: 0;
+    border: 0;
+    border-bottom: 1px solid var(--chat-line);
+  }
+  .ttown-chat-header {
+    min-height: 80px;
+    padding: 10px 14px;
+  }
+  .ttown-chat-header .qq-face {
+    width: 60px;
+    height: 60px;
+  }
+  .qq-chat-identity {
+    gap: 14px;
+  }
+  .qq-chat-identity b {
+    font-size: 20px;
+  }
+  .qq-chat-identity span {
+    font-size: 15px;
+    max-width: 190px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .ttown-chat-header-actions {
+    gap: 0;
+  }
+  .qq-mobile-showcase {
+    min-height: 44px;
+    padding: 6px 12px;
+    font-size: 16px;
+    background: #fffaf0;
+    color: #17202b;
+    border-color: #b5a58a;
+    box-shadow: none;
+  }
+  .ttown-chat-transcript {
+    padding: 16px 18px;
+  }
+  .ttown-chat-time-separator {
+    margin: 0 0 20px;
+    font-size: 16px;
+    gap: 15px;
+  }
+  .ttown-chat-row {
+    margin-bottom: 22px;
+  }
+  .qq-message-meta {
+    font-size: 17px;
+  }
+  .qq-message-meta time {
+    font-size: 15px;
+  }
+  .ttown-contacts-modal .webgame-contact-message-bubble {
+    font-size: 16px;
+    line-height: 1.65;
+    margin-top: 4px;
+  }
+  .qq-composer-toolbar {
+    height: 46px;
+    min-height: 46px;
+    padding: 0 8px;
+  }
+  .qq-composer-toolbar > button,
+  .ttown-contacts-modal .ttown-expression-trigger {
+    font-size: 14px;
+    padding: 0 8px;
+    gap: 7px;
+  }
+  .qq-composer-toolbar svg {
+    width: 22px;
+    height: 22px;
+  }
+  .qq-composer-toolbar > button,
+  .qq-composer-toolbar > div {
+    flex: 0 1 auto;
+  }
+  .ttown-chat-input-row {
+    padding: 8px 14px 0;
+  }
+  .ttown-chat-input {
+    height: 58px;
+    min-height: 58px;
+    max-height: 58px;
+    font-size: 16px;
+    padding: 8px;
+  }
+  .qq-composer-footer {
+    min-height: 56px;
+    height: 56px;
+    padding: 6px 14px max(6px, env(safe-area-inset-bottom));
+    gap: 14px;
+  }
+  .qq-character-count {
+    font-size: 14px;
+  }
+  .qq-send-hint {
+    display: none;
+  }
+  .ttown-chat-send.webgame-pixel-button {
+    font-size: 17px;
+    padding: 7px 22px;
+  }
+  .qq-showcase {
+    height: 100%;
+    border: 0;
+    padding: 0 14px max(14px, env(safe-area-inset-bottom));
+  }
+  .qq-showcase-heading {
+    display: none;
+  }
+  .qq-showcase-art {
+    height: calc(var(--qq-viewport-height, 100dvh) - 208px);
+    min-height: 320px;
+    margin: 0 -14px;
+  }
+  .qq-showcase-art > img {
+    padding: 12px 6px;
+  }
+  .qq-showcase-caption {
+    height: auto;
+    padding: 12px 0;
+    text-align: left;
+  }
+  .qq-showcase-caption > strong {
+    display: block;
+    font-size: 21px;
+  }
+  .qq-showcase-caption p {
+    font-size: 15px;
+    margin-top: 3px;
+  }
+  .ttown-contacts-modal .qq-continue {
+    width: 100%;
+    min-height: 44px;
+    font-size: 17px;
+    background: #4f92c7;
+    color: white;
+    border-color: #2e6fa4;
+    margin: 0;
+  }
+  .qq-supporting-overlay {
+    padding: 0 !important;
+  }
+  .qq-supporting-modal .ttown-modal-scroll {
+    max-height: none;
+    padding: 20px 18px max(20px, env(safe-area-inset-bottom));
+  }
+  .qq-support-identity {
+    gap: 18px;
+  }
+  .qq-profile-content > .qq-support-identity .qq-face {
+    width: 88px;
+    height: 88px;
+  }
+  .qq-profile-content section {
+    padding: 12px 0;
+  }
+  .qq-profile-facts {
+    margin: 14px 0;
+  }
+  .qq-profile-content > .qq-support-footer .qq-button {
+    width: 100%;
+  }
+  .qq-notebook-content {
+    min-height: 100%;
+    display: flex;
+    flex-direction: column;
+  }
+  .qq-notebook-content > .qq-support-identity {
+    display: block;
+    margin-bottom: 18px;
+  }
+  .qq-notebook-label {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+  }
+  .qq-notebook-label textarea {
+    flex: 1;
+    min-height: 200px;
+    font-size: 16px;
+    resize: none;
+  }
+  .qq-notebook-content .qq-support-footer {
+    justify-content: space-between;
+  }
+  .qq-history-modal .ttown-modal-scroll {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+  }
+  .qq-history-transcript {
+    flex: 1;
+    min-height: 0;
+    max-height: none;
+  }
+  .qq-history-modal .qq-support-footer {
+    flex-shrink: 0;
+  }
+  .qq-history-modal .qq-support-footer .qq-button {
+    width: 100%;
+  }
+  .qq-end-confirm {
+    height: auto;
+    min-height: 0;
+  }
+}
+@media (max-width: 360px) {
+  .ttown-chat-header {
+    padding: 10px;
+  }
+  .qq-chat-identity {
+    gap: 10px;
+  }
+  .qq-chat-identity span {
+    max-width: 152px;
+    font-size: 14px;
+  }
+  .qq-mobile-showcase {
+    padding: 6px 8px;
+  }
+  .qq-composer-toolbar {
+    padding: 0 4px;
+  }
+  .qq-composer-toolbar > button,
+  .ttown-contacts-modal .ttown-expression-trigger {
+    padding: 0 5px;
+    gap: 4px;
+    font-size: 13px;
+  }
+  .qq-support-back {
+    font-size: 13px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .qq-contacts-dialog *,
+  .qq-supporting-dialog * {
+    scroll-behavior: auto !important;
+    animation: none !important;
+    transition: none !important;
+  }
+}
+/* Shared modal scrollbar reservation and older component selectors must not shrink Contacts. */
+.ttown-contacts-modal {
+  --chat-ink: #17202b;
+  --chat-muted: #7d8390;
+  --chat-paper: #fffdf5;
+  --chat-line: #cec3ac;
+}
+.ttown-contacts-modal .ttown-contacts-body {
+  scrollbar-gutter: auto;
+}
+.ttown-contacts-modal .ttown-chat-input {
+  height: 116px;
+  min-height: 116px;
+  max-height: 116px;
+}
+.ttown-contacts-modal .ttown-chat-send.webgame-pixel-button {
+  border-width: 1px;
+  box-shadow:
+    inset 0 1px #a5ccec,
+    inset 0 -1px #377cae;
+}
+.qq-header-description {
+  display: none !important;
+}
+.qq-mobile-date > span {
+  padding: 0;
+  background: transparent;
+  border-radius: 0;
+}
+@media (max-width: 1023px) {
+  .ttown-contacts-modal .ttown-chat-input {
+    height: 58px;
+    min-height: 58px;
+    max-height: 58px;
+  }
+  .qq-header-signature {
+    display: none !important;
+  }
+  .qq-header-description {
+    display: block !important;
+  }
+  .qq-history-label-mobile {
+    display: none;
+  }
+  .qq-history-label-desktop {
+    display: inline;
+  }
+}
+.qq-supporting-dialog,
+.qq-confirm-dialog {
+  max-height: none !important;
+}
+.qq-supporting-modal .ttown-modal-scroll {
+  scrollbar-gutter: auto;
+}
+.qq-before-icon {
+  color: #c9bba3;
+  margin-bottom: 10px;
+}
+.qq-before-group h2 {
+  font-size: 24px;
+  font-weight: 500;
+  margin: 0;
+  color: #26303d;
+}
+.qq-before-group .qq-before-description {
+  max-width: 380px;
+  line-height: 1.6;
+  margin-bottom: 16px;
+}
+.qq-expression-close {
+  position: absolute;
+  top: 3px;
+  right: 3px;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  color: #78674b;
+}
+@media (min-width: 1024px) {
+  .qq-contacts-dialog {
+    position: relative;
+    top: -2px;
+  }
+  .ttown-contacts-modal {
+    height: calc(var(--qq-viewport-height, 100dvh) - 116px);
+  }
+  .ttown-contacts-modal .ttown-contacts-body {
+    padding-top: 11px;
+    padding-bottom: 17px;
+  }
+}
+@media (max-width: 1023px) {
+  .qq-before-group h2 {
+    font-size: 22px;
+  }
+  .qq-before-group .qq-before-description {
+    max-width: 230px;
+    font-size: 16px;
+  }
+  .qq-before-group > .qq-button {
+    min-width: 156px;
+  }
+  .qq-before-group {
+    gap: 14px;
+    transform: translateY(32px);
+  }
+  .qq-before-break {
+    display: block;
+  }
+  .qq-before-icon {
+    width: 54px;
+    height: 54px;
+  }
+  .qq-profile-content {
+    min-height: 100%;
+    display: flex;
+    flex-direction: column;
+  }
+  .qq-profile-content > .qq-support-identity .qq-face {
+    width: 98px;
+    height: 98px;
+  }
+  .qq-profile-content > .qq-support-footer {
+    margin-top: auto;
+    padding-top: 24px;
+  }
+  .qq-notebook-modal .ttown-modal-scroll {
+    padding: 12px 16px max(16px, env(safe-area-inset-bottom));
+  }
+  .qq-notebook-content > .qq-support-identity {
+    display: flex;
+    padding-bottom: 12px;
+    margin-bottom: 14px;
+  }
+  .qq-notebook-content > .qq-support-identity .qq-face {
+    width: 60px;
+    height: 60px;
+  }
+  .qq-notebook-content > .qq-support-identity b {
+    font-size: 20px;
+  }
+  .qq-notebook-content .qq-support-footer > .qq-button:first-child {
+    display: none;
+  }
+  .qq-notebook-content .qq-support-footer {
+    justify-content: flex-end;
+  }
+  .ttown-contacts-modal .town-chat-disclosure {
+    max-height: 22dvh;
+    overflow: auto;
+  }
+}
+@media (max-width: 1023px) {
+  .qq-mobile-showcase > svg {
+    display: block;
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+  }
+}
+.qq-history-readonly {
+  align-self: center;
+  color: #858b98;
+  font-size: 14px;
+  margin-right: auto;
+}
+@media (min-width: 1024px) {
+  .qq-supporting-dialog:has(.qq-history-modal) {
+    transform: translate(-5px, -40px);
+  }
+  .qq-history-modal {
+    height: 548px;
+  }
+  .qq-history-modal .ttown-modal-scroll {
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    padding: 20px 30px 12px;
+    max-height: none;
+  }
+  .qq-history-modal .qq-support-identity {
+    display: none;
+  }
+  .qq-history-transcript {
+    flex: 1;
+    min-height: 0;
+    max-height: none;
+    padding-top: 0;
+  }
+  .qq-history-message p {
+    margin-top: 4px;
+    font-size: 19px;
+  }
+  .qq-history-modal .qq-support-footer {
+    margin: 0 -30px -12px;
+    padding: 12px 20px;
+    border-top: 1px solid #ded5c1;
+  }
+  .qq-supporting-dialog:has(.qq-profile-modal) {
+    transform: translate(69px, 25px);
+  }
+  .qq-profile-modal .ttown-dialog-header {
+    height: 44px;
+    min-height: 44px;
+  }
+  .qq-profile-modal .ttown-dialog-header > [data-testid='webgame-modal-close'] {
+    min-height: 32px;
+    height: 32px;
+    min-width: 34px;
+    width: 34px;
+    font-size: 18px;
+  }
+  .qq-profile-facts {
+    margin-top: 13px;
+    margin-bottom: 13px;
+  }
+  .qq-profile-content section {
+    padding-top: 11px;
+    padding-bottom: 11px;
+  }
+  .qq-profile-content > .qq-support-footer {
+    margin-top: 10px;
+  }
+  .qq-supporting-dialog:has(.qq-notebook-modal) {
+    transform: translateY(14px);
+  }
+  .qq-notebook-content {
+    position: relative;
+  }
+  .qq-notebook-meta {
+    position: absolute;
+    bottom: 12px;
+    left: 0;
+    margin: 0;
+    max-width: calc(100% - 250px);
+  }
+}
+@media (max-width: 1023px) {
+  .qq-profile-content > .qq-support-footer {
+    padding-bottom: 14px;
+  }
+  .qq-profile-content > .qq-support-footer .qq-button {
+    width: 190px;
+    max-width: 100%;
+  }
+  .qq-history-modal .ttown-modal-scroll {
+    padding: 10px 16px max(16px, env(safe-area-inset-bottom));
+  }
+  .qq-history-modal .qq-support-identity {
+    padding-bottom: 10px;
+  }
+  .qq-history-modal .qq-support-identity .qq-face {
+    width: 60px;
+    height: 60px;
+  }
+  .qq-history-modal .qq-support-identity strong {
+    font-size: 20px;
+  }
+  .qq-history-modal .qq-support-footer {
+    justify-content: space-between;
+    margin: 0 -16px -16px;
+    padding: 12px 16px max(16px, env(safe-area-inset-bottom));
+    border-top: 1px solid #ded5c1;
+  }
+  .qq-history-modal .qq-support-footer .qq-button {
+    width: auto;
+    min-width: 100px;
+  }
+}
+
+/* Contact groups share the fixed-height dialog with the resident chat. */
+.ttown-contacts-modal .ttown-contacts-body {
+  display: flex;
+  flex-direction: column;
+}
+.ttown-contacts-body > .ttown-contacts-content {
+  flex: 1;
+  height: auto;
+  min-height: 0;
+}
+@media (max-width: 1023px) {
+  .ttown-contacts-modal .qq-showcase {
+    display: flex;
+    flex-direction: column;
+  }
+  .ttown-contacts-modal .qq-showcase-art {
+    height: auto;
+    min-height: 0;
+    flex: 1;
+  }
+  .ttown-contacts-modal .qq-showcase-caption,
+  .ttown-contacts-modal .qq-continue {
+    flex-shrink: 0;
+  }
+}

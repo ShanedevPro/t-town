@@ -1,0 +1,261 @@
+{
+  "version": 1,
+  "sourceCommit": "community-example",
+  "batchId": "signal-starter-production-20261010-v1",
+  "cards": [
+    {
+      "key": "resident-01",
+      "nickname": "Example Student 1",
+      "schoolId": "thu_town",
+      "avatar": "student-yellow-hoodie",
+      "portraitPresetId": "portrait-v1-01",
+      "language": "zh",
+      "introduction": "Fictional local example. Replace with your own community content.",
+      "interests": []
+    },
+    {
+      "key": "resident-02",
+      "nickname": "Example Student 2",
+      "schoolId": "thu_town",
+      "avatar": "student-mint-sweatshirt",
+      "portraitPresetId": "portrait-v1-02",
+      "language": "zh",
+      "introduction": "Fictional local example. Replace with your own community content.",
+      "interests": []
+    },
+    {
+      "key": "resident-03",
+      "nickname": "Example Student 3",
+      "schoolId": "thu_town",
+      "avatar": "student-coral-cardigan",
+      "portraitPresetId": "portrait-v1-03",
+      "language": "zh",
+      "introduction": "Fictional local example. Replace with your own community content.",
+      "interests": []
+    },
+    {
+      "key": "resident-04",
+      "nickname": "Example Student 4",
+      "schoolId": "thu_town",
+      "avatar": "student-blue-varsity",
+      "portraitPresetId": "portrait-v1-04",
+      "language": "zh",
+      "introduction": "Fictional local example. Replace with your own community content.",
+      "interests": []
+    },
+    {
+      "key": "resident-05",
+      "nickname": "Example Student 5",
+      "schoolId": "thu_town",
+      "avatar": "student-lavender-sweater",
+      "portraitPresetId": "portrait-v1-05",
+      "language": "zh",
+      "introduction": "Fictional local example. Replace with your own community content.",
+      "interests": []
+    },
+    {
+      "key": "resident-06",
+      "nickname": "Example Student 6",
+      "schoolId": "thu_town",
+      "avatar": "student-cream-knitwear",
+      "portraitPresetId": "portrait-v1-06",
+      "language": "zh",
+      "introduction": "Fictional local example. Replace with your own community content.",
+      "interests": []
+    },
+    {
+      "key": "resident-07",
+      "nickname": "Example Student 7",
+      "schoolId": "pku_town",
+      "avatar": "student-denim-jacket",
+      "portraitPresetId": "portrait-v1-07",
+      "language": "zh",
+      "introduction": "Fictional local example. Replace with your own community content.",
+      "interests": []
+    },
+    {
+      "key": "resident-08",
+      "nickname": "Example Student 8",
+      "schoolId": "pku_town",
+      "avatar": "student-forest-overshirt",
+      "portraitPresetId": "portrait-v1-08",
+      "language": "zh",
+      "introduction": "Fictional local example. Replace with your own community content.",
+      "interests": []
+    },
+    {
+      "key": "resident-09",
+      "nickname": "Example Student 9",
+      "schoolId": "ruc",
+      "avatar": "student-peach-hoodie",
+      "portraitPresetId": "portrait-v1-01",
+      "language": "zh",
+      "introduction": "Fictional local example. Replace with your own community content.",
+      "interests": []
+    },
+    {
+      "key": "resident-10",
+      "nickname": "Example Student 10",
+      "schoolId": "bnu",
+      "avatar": "student-red-track",
+      "portraitPresetId": "portrait-v1-02",
+      "language": "zh",
+      "introduction": "Fictional local example. Replace with your own community content.",
+      "interests": []
+    },
+    {
+      "key": "resident-11",
+      "nickname": "Example Student 11",
+      "schoolId": "buaa",
+      "avatar": "student-sky-blue-shirt",
+      "portraitPresetId": "portrait-v1-03",
+      "language": "en",
+      "introduction": "Fictional local example. Replace with your own community content.",
+      "interests": []
+    },
+    {
+      "key": "resident-12",
+      "nickname": "Example Student 12",
+      "schoolId": "bupt",
+      "avatar": "student-plum-overalls",
+      "portraitPresetId": "portrait-v1-04",
+      "language": "en",
+      "introduction": "Fictional local example. Replace with your own community content.",
+      "interests": []
+    }
+  ],
+  "posts": [
+    {
+      "key": "sleep",
+      "residentKey": "resident-02",
+      "language": "zh",
+      "title": "A fictional campus example for local development.",
+      "text": "A fictional campus example for local development."
+    },
+    {
+      "key": "music-app",
+      "residentKey": "resident-09",
+      "language": "zh",
+      "title": "A fictional campus example for local development.",
+      "text": "A fictional campus example for local development."
+    },
+    {
+      "key": "weekend",
+      "residentKey": "resident-10",
+      "language": "zh",
+      "title": "A fictional campus example for local development.",
+      "text": "A fictional campus example for local development."
+    },
+    {
+      "key": "movies",
+      "residentKey": "resident-06",
+      "language": "zh",
+      "title": "A fictional campus example for local development.",
+      "text": "A fictional campus example for local development."
+    },
+    {
+      "key": "hello",
+      "residentKey": "resident-08",
+      "language": "zh",
+      "title": "A fictional campus example for local development.",
+      "text": "A fictional campus example for local development."
+    },
+    {
+      "key": "rest",
+      "residentKey": "resident-04",
+      "language": "zh",
+      "title": "A fictional campus example for local development.",
+      "text": "A fictional campus example for local development."
+    },
+    {
+      "key": "coop",
+      "residentKey": "resident-07",
+      "language": "zh",
+      "title": "A fictional campus example for local development.",
+      "text": "A fictional campus example for local development."
+    },
+    {
+      "key": "simple-app",
+      "residentKey": "resident-01",
+      "language": "zh",
+      "title": "A fictional campus example for local development.",
+      "text": "A fictional campus example for local development."
+    },
+    {
+      "key": "listening",
+      "residentKey": "resident-11",
+      "language": "en",
+      "title": "A fictional campus example for local development.",
+      "text": "A fictional campus example for local development."
+    },
+    {
+      "key": "music-en",
+      "residentKey": "resident-12",
+      "language": "en",
+      "title": "A fictional campus example for local development.",
+      "text": "A fictional campus example for local development."
+    }
+  ],
+  "replies": [
+    {
+      "key": "reply-01",
+      "residentKey": "resident-05",
+      "postKey": "sleep",
+      "text": "A fictional campus example for local development."
+    },
+    {
+      "key": "reply-02",
+      "residentKey": "resident-03",
+      "postKey": "sleep",
+      "text": "A fictional campus example for local development."
+    },
+    {
+      "key": "reply-03",
+      "residentKey": "resident-08",
+      "postKey": "music-app",
+      "text": "A fictional campus example for local development."
+    },
+    {
+      "key": "reply-04",
+      "residentKey": "resident-05",
+      "postKey": "movies",
+      "text": "A fictional campus example for local development."
+    },
+    {
+      "key": "reply-05",
+      "residentKey": "resident-01",
+      "postKey": "hello",
+      "text": "A fictional campus example for local development."
+    },
+    {
+      "key": "reply-06",
+      "residentKey": "resident-10",
+      "postKey": "hello",
+      "text": "A fictional campus example for local development."
+    },
+    {
+      "key": "reply-07",
+      "residentKey": "resident-03",
+      "postKey": "coop",
+      "text": "A fictional campus example for local development."
+    },
+    {
+      "key": "reply-08",
+      "residentKey": "resident-09",
+      "postKey": "simple-app",
+      "text": "A fictional campus example for local development."
+    },
+    {
+      "key": "reply-09",
+      "residentKey": "resident-12",
+      "postKey": "listening",
+      "text": "A fictional campus example for local development."
+    },
+    {
+      "key": "reply-10",
+      "residentKey": "resident-11",
+      "postKey": "music-en",
+      "text": "A fictional campus example for local development."
+    }
+  ]
+}

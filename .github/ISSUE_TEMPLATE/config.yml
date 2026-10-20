@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Private security report
+    url: https://github.com/ShanedevPro/T-Town/security/advisories/new
+    about: Use private reporting for vulnerabilities; never post secrets publicly.

@@ -1,0 +1,782 @@
+[
+  {
+    "id": "kapi-cafe-window-rest-v1",
+    "version": "v1-812dede375545773",
+    "species": "capybara",
+    "sceneKey": "cafe-window-rest",
+    "base": "/ai-town/assets/pet-adventure/postcards/storybook-v1/kapi-cafe-window-rest-v1-v1-812dede375545773",
+    "active": true,
+    "bytes": {
+      "256": 18266,
+      "512": 62644,
+      "1024": 200376
+    }
+  },
+  {
+    "id": "kapi-nightclub-dance-v1",
+    "version": "v1-be376deac05d5524",
+    "species": "capybara",
+    "sceneKey": "nightclub-dance",
+    "base": "/ai-town/assets/pet-adventure/postcards/storybook-v1/kapi-nightclub-dance-v1-v1-be376deac05d5524",
+    "active": true,
+    "bytes": {
+      "256": 21828,
+      "512": 75448,
+      "1024": 251296
+    }
+  },
+  {
+    "id": "kapi-internet-cafe-game-v1",
+    "version": "v2-4675a5c6526a1897",
+    "species": "capybara",
+    "sceneKey": "internet-cafe-game",
+    "base": "/ai-town/assets/pet-adventure/postcards/storybook-v1/kapi-internet-cafe-game-v1-v2-4675a5c6526a1897",
+    "active": true,
+    "bytes": {
+      "256": 18000,
+      "512": 54970,
+      "1024": 167194
+    }
+  },
+  {
+    "id": "kapi-bookshop-reading-v1",
+    "version": "v1-228b1a22518637cc",
+    "species": "capybara",
+    "sceneKey": "bookshop-reading",
+    "base": "/ai-town/assets/pet-adventure/postcards/storybook-v1/kapi-bookshop-reading-v1-v1-228b1a22518637cc",
+    "active": true,
+    "bytes": {
+      "256": 19174,
+      "512": 62118,
+      "1024": 180534
+    }
+  },
+  {
+    "id": "kapi-night-market-stall-rest-v1",
+    "version": "v1-4995b61d27588b64",
+    "species": "capybara",
+    "sceneKey": "night-market-stall-rest",
+    "base": "/ai-town/assets/pet-adventure/postcards/storybook-v1/kapi-night-market-stall-rest-v1-v1-4995b61d27588b64",
+    "active": true,
+    "bytes": {
+      "256": 20480,
+      "512": 69702,
+      "1024": 214466
+    }
+  },
+  {
+    "id": "kapi-ai-community-idea-sketch-v1",
+    "version": "v2-94ff6425351cc498",
+    "species": "capybara",
+    "sceneKey": "ai-community-idea-sketch",
+    "base": "/ai-town/assets/pet-adventure/postcards/storybook-v1/kapi-ai-community-idea-sketch-v1-v2-94ff6425351cc498",
+    "active": true,
+    "bytes": {
+      "256": 19772,
+      "512": 56654,
+      "1024": 156124
+    }
+  },
+  {
+    "id": "momo-cafe-window-rest-v1",
+    "version": "v1-75ecf304093c88e2",
+    "species": "cat",
+    "sceneKey": "cafe-window-rest",
+    "base": "/ai-town/assets/pet-adventure/postcards/storybook-v1/momo-cafe-window-rest-v1-v1-75ecf304093c88e2",
+    "active": true,
+    "bytes": {
+      "256": 19460,
+      "512": 67998,
+      "1024": 221384
+    }
+  },
+  {
+    "id": "momo-nightclub-dance-v1",
+    "version": "v1-3abb4866f4f6abbc",
+    "species": "cat",
+    "sceneKey": "nightclub-dance",
+    "base": "/ai-town/assets/pet-adventure/postcards/storybook-v1/momo-nightclub-dance-v1-v1-3abb4866f4f6abbc",
+    "active": true,
+    "bytes": {
+      "256": 21090,
+      "512": 73874,
+      "1024": 241430
+    }
+  },
+  {
+    "id": "momo-internet-cafe-game-v1",
+    "version": "v2-ca7e2be4bdf598b4",
+    "species": "cat",
+    "sceneKey": "internet-cafe-game",
+    "base": "/ai-town/assets/pet-adventure/postcards/storybook-v1/momo-internet-cafe-game-v1-v2-ca7e2be4bdf598b4",
+    "active": true,
+    "bytes": {
+      "256": 20056,
+      "512": 63190,
+      "1024": 178114
+    }
+  },
+  {
+    "id": "momo-bookshop-reading-v1",
+    "version": "v1-407d3e7f663ff9ea",
+    "species": "cat",
+    "sceneKey": "bookshop-reading",
+    "base": "/ai-town/assets/pet-adventure/postcards/storybook-v1/momo-bookshop-reading-v1-v1-407d3e7f663ff9ea",
+    "active": true,
+    "bytes": {
+      "256": 20470,
+      "512": 69570,
+      "1024": 205120
+    }
+  },
+  {
+    "id": "momo-night-market-stall-rest-v1",
+    "version": "v1-d5f02d0b195afb57",
+    "species": "cat",
+    "sceneKey": "night-market-stall-rest",
+    "base": "/ai-town/assets/pet-adventure/postcards/storybook-v1/momo-night-market-stall-rest-v1-v1-d5f02d0b195afb57",
+    "active": true,
+    "bytes": {
+      "256": 19946,
+      "512": 67076,
+      "1024": 198438
+    }
+  },
+  {
+    "id": "momo-ai-community-idea-sketch-v1",
+    "version": "v1-adccb39aa880de01",
+    "species": "cat",
+    "sceneKey": "ai-community-idea-sketch",
+    "base": "/ai-town/assets/pet-adventure/postcards/storybook-v1/momo-ai-community-idea-sketch-v1-v1-adccb39aa880de01",
+    "active": true,
+    "bytes": {
+      "256": 18190,
+      "512": 54566,
+      "1024": 156766
+    }
+  },
+  {
+    "id": "abu-cafe-window-rest-v1",
+    "version": "v1-e50025a8627e65d5",
+    "species": "dog",
+    "sceneKey": "cafe-window-rest",
+    "base": "/ai-town/assets/pet-adventure/postcards/storybook-v1/abu-cafe-window-rest-v1-v1-e50025a8627e65d5",
+    "active": true,
+    "bytes": {
+      "256": 20938,
+      "512": 67690,
+      "1024": 191334
+    }
+  },
+  {
+    "id": "abu-nightclub-dance-v1",
+    "version": "v1-8083a87c7a3a2a4b",
+    "species": "dog",
+    "sceneKey": "nightclub-dance",
+    "base": "/ai-town/assets/pet-adventure/postcards/storybook-v1/abu-nightclub-dance-v1-v1-8083a87c7a3a2a4b",
+    "active": true,
+    "bytes": {
+      "256": 21860,
+      "512": 75780,
+      "1024": 249670
+    }
+  },
+  {
+    "id": "abu-internet-cafe-game-v1",
+    "version": "v2-88fe005a9dbe6452",
+    "species": "dog",
+    "sceneKey": "internet-cafe-game",
+    "base": "/ai-town/assets/pet-adventure/postcards/storybook-v1/abu-internet-cafe-game-v1-v2-88fe005a9dbe6452",
+    "active": true,
+    "bytes": {
+      "256": 19466,
+      "512": 57364,
+      "1024": 165426
+    }
+  },
+  {
+    "id": "abu-bookshop-reading-v1",
+    "version": "v1-7a629bc37199b26b",
+    "species": "dog",
+    "sceneKey": "bookshop-reading",
+    "base": "/ai-town/assets/pet-adventure/postcards/storybook-v1/abu-bookshop-reading-v1-v1-7a629bc37199b26b",
+    "active": true,
+    "bytes": {
+      "256": 21844,
+      "512": 73532,
+      "1024": 222744
+    }
+  },
+  {
+    "id": "abu-night-market-stall-rest-v1",
+    "version": "v1-468fcc00d9824292",
+    "species": "dog",
+    "sceneKey": "night-market-stall-rest",
+    "base": "/ai-town/assets/pet-adventure/postcards/storybook-v1/abu-night-market-stall-rest-v1-v1-468fcc00d9824292",
+    "active": true,
+    "bytes": {
+      "256": 21842,
+      "512": 69142,
+      "1024": 199216
+    }
+  },
+  {
+    "id": "abu-ai-community-idea-sketch-v1",
+    "version": "v1-4d021e506958ed38",
+    "species": "dog",
+    "sceneKey": "ai-community-idea-sketch",
+    "base": "/ai-town/assets/pet-adventure/postcards/storybook-v1/abu-ai-community-idea-sketch-v1-v1-4d021e506958ed38",
+    "active": true,
+    "bytes": {
+      "256": 19818,
+      "512": 61100,
+      "1024": 172302
+    }
+  },
+  {
+    "id": "ran-cafe-window-rest-v1",
+    "version": "v1-9e1b5e5bf5e1d533",
+    "species": "fox",
+    "sceneKey": "cafe-window-rest",
+    "base": "/ai-town/assets/pet-adventure/postcards/storybook-v1/ran-cafe-window-rest-v1-v1-9e1b5e5bf5e1d533",
+    "active": true,
+    "bytes": {
+      "256": 20016,
+      "512": 69130,
+      "1024": 212784
+    }
+  },
+  {
+    "id": "ran-nightclub-dance-v1",
+    "version": "v1-e2f9f528e08b2c28",
+    "species": "fox",
+    "sceneKey": "nightclub-dance",
+    "base": "/ai-town/assets/pet-adventure/postcards/storybook-v1/ran-nightclub-dance-v1-v1-e2f9f528e08b2c28",
+    "active": true,
+    "bytes": {
+      "256": 22244,
+      "512": 76360,
+      "1024": 248418
+    }
+  },
+  {
+    "id": "ran-internet-cafe-game-v1",
+    "version": "v2-c65a99246e1348ad",
+    "species": "fox",
+    "sceneKey": "internet-cafe-game",
+    "base": "/ai-town/assets/pet-adventure/postcards/storybook-v1/ran-internet-cafe-game-v1-v2-c65a99246e1348ad",
+    "active": true,
+    "bytes": {
+      "256": 19112,
+      "512": 58228,
+      "1024": 172382
+    }
+  },
+  {
+    "id": "ran-bookshop-reading-v1",
+    "version": "v1-0f698ba10f74477d",
+    "species": "fox",
+    "sceneKey": "bookshop-reading",
+    "base": "/ai-town/assets/pet-adventure/postcards/storybook-v1/ran-bookshop-reading-v1-v1-0f698ba10f74477d",
+    "active": true,
+    "bytes": {
+      "256": 20536,
+      "512": 64148,
+      "1024": 173442
+    }
+  },
+  {
+    "id": "ran-night-market-stall-rest-v1",
+    "version": "v1-fa15f01ca708fcd5",
+    "species": "fox",
+    "sceneKey": "night-market-stall-rest",
+    "base": "/ai-town/assets/pet-adventure/postcards/storybook-v1/ran-night-market-stall-rest-v1-v1-fa15f01ca708fcd5",
+    "active": true,
+    "bytes": {
+      "256": 23102,
+      "512": 79606,
+      "1024": 246530
+    }
+  },
+  {
+    "id": "ran-ai-community-idea-sketch-v1",
+    "version": "v1-c07feb78c5c61abe",
+    "species": "fox",
+    "sceneKey": "ai-community-idea-sketch",
+    "base": "/ai-town/assets/pet-adventure/postcards/storybook-v1/ran-ai-community-idea-sketch-v1-v1-c07feb78c5c61abe",
+    "active": true,
+    "bytes": {
+      "256": 21460,
+      "512": 65528,
+      "1024": 181026
+    }
+  },
+  {
+    "id": "kapi-nightclub-argument-v1",
+    "version": "v1-546e0ff291dbb65d",
+    "species": "capybara",
+    "sceneKey": "nightclub-argument",
+    "base": "/ai-town/assets/pet-adventure/postcards/storybook-v1/kapi-nightclub-argument-v1-v1-546e0ff291dbb65d",
+    "active": true,
+    "bytes": {
+      "256": 21964,
+      "512": 75310,
+      "1024": 237502
+    }
+  },
+  {
+    "id": "kapi-cafe-spill-v1",
+    "version": "v1-ee3d23b183c4e3dd",
+    "species": "capybara",
+    "sceneKey": "cafe-spill",
+    "base": "/ai-town/assets/pet-adventure/postcards/storybook-v1/kapi-cafe-spill-v1-v1-ee3d23b183c4e3dd",
+    "active": true,
+    "bytes": {
+      "256": 20560,
+      "512": 66318,
+      "1024": 201546
+    }
+  },
+  {
+    "id": "kapi-internet-cafe-crash-v1",
+    "version": "v2-c1d3597c95ae84ad",
+    "species": "capybara",
+    "sceneKey": "internet-cafe-crash",
+    "base": "/ai-town/assets/pet-adventure/postcards/storybook-v1/kapi-internet-cafe-crash-v1-v2-c1d3597c95ae84ad",
+    "active": true,
+    "bytes": {
+      "256": 18350,
+      "512": 58674,
+      "1024": 170950
+    }
+  },
+  {
+    "id": "momo-nightclub-argument-v1",
+    "version": "v1-0a1b66ce0d0d9e32",
+    "species": "cat",
+    "sceneKey": "nightclub-argument",
+    "base": "/ai-town/assets/pet-adventure/postcards/storybook-v1/momo-nightclub-argument-v1-v1-0a1b66ce0d0d9e32",
+    "active": true,
+    "bytes": {
+      "256": 22316,
+      "512": 73650,
+      "1024": 224610
+    }
+  },
+  {
+    "id": "momo-cafe-spill-v1",
+    "version": "v1-04f46e588c1e74cd",
+    "species": "cat",
+    "sceneKey": "cafe-spill",
+    "base": "/ai-town/assets/pet-adventure/postcards/storybook-v1/momo-cafe-spill-v1-v1-04f46e588c1e74cd",
+    "active": true,
+    "bytes": {
+      "256": 20942,
+      "512": 67936,
+      "1024": 189796
+    }
+  },
+  {
+    "id": "momo-internet-cafe-crash-v1",
+    "version": "v2-26539899e8f6778d",
+    "species": "cat",
+    "sceneKey": "internet-cafe-crash",
+    "base": "/ai-town/assets/pet-adventure/postcards/storybook-v1/momo-internet-cafe-crash-v1-v2-26539899e8f6778d",
+    "active": true,
+    "bytes": {
+      "256": 18608,
+      "512": 57690,
+      "1024": 173710
+    }
+  },
+  {
+    "id": "abu-nightclub-argument-v1",
+    "version": "v1-a72e3f43e1ff5fd5",
+    "species": "dog",
+    "sceneKey": "nightclub-argument",
+    "base": "/ai-town/assets/pet-adventure/postcards/storybook-v1/abu-nightclub-argument-v1-v1-a72e3f43e1ff5fd5",
+    "active": true,
+    "bytes": {
+      "256": 22746,
+      "512": 75902,
+      "1024": 229534
+    }
+  },
+  {
+    "id": "abu-cafe-spill-v1",
+    "version": "v1-62f2fdc7d74146ae",
+    "species": "dog",
+    "sceneKey": "cafe-spill",
+    "base": "/ai-town/assets/pet-adventure/postcards/storybook-v1/abu-cafe-spill-v1-v1-62f2fdc7d74146ae",
+    "active": true,
+    "bytes": {
+      "256": 21286,
+      "512": 67378,
+      "1024": 186758
+    }
+  },
+  {
+    "id": "abu-internet-cafe-crash-v1",
+    "version": "v2-4a292dff70b9289f",
+    "species": "dog",
+    "sceneKey": "internet-cafe-crash",
+    "base": "/ai-town/assets/pet-adventure/postcards/storybook-v1/abu-internet-cafe-crash-v1-v2-4a292dff70b9289f",
+    "active": true,
+    "bytes": {
+      "256": 18484,
+      "512": 53380,
+      "1024": 153144
+    }
+  },
+  {
+    "id": "ran-nightclub-argument-v1",
+    "version": "v1-b0b90b7cd2e2a694",
+    "species": "fox",
+    "sceneKey": "nightclub-argument",
+    "base": "/ai-town/assets/pet-adventure/postcards/storybook-v1/ran-nightclub-argument-v1-v1-b0b90b7cd2e2a694",
+    "active": true,
+    "bytes": {
+      "256": 22642,
+      "512": 76210,
+      "1024": 231268
+    }
+  },
+  {
+    "id": "ran-cafe-spill-v1",
+    "version": "v2-459d1a048d277459",
+    "species": "fox",
+    "sceneKey": "cafe-spill",
+    "base": "/ai-town/assets/pet-adventure/postcards/storybook-v1/ran-cafe-spill-v1-v2-459d1a048d277459",
+    "active": true,
+    "bytes": {
+      "256": 20664,
+      "512": 61594,
+      "1024": 159990
+    }
+  },
+  {
+    "id": "ran-internet-cafe-crash-v1",
+    "version": "v3-ff8f0366309dd6ff",
+    "species": "fox",
+    "sceneKey": "internet-cafe-crash",
+    "base": "/ai-town/assets/pet-adventure/postcards/storybook-v1/ran-internet-cafe-crash-v1-v3-ff8f0366309dd6ff",
+    "active": true,
+    "bytes": {
+      "256": 19076,
+      "512": 58300,
+      "1024": 166762
+    }
+  },
+  {
+    "id": "kapi-internet-cafe-game-loss-v1",
+    "version": "v1-3bc38e69b37aa15a",
+    "species": "capybara",
+    "sceneKey": "internet-cafe-game-loss",
+    "base": "/ai-town/assets/pet-adventure/postcards/storybook-v1/kapi-internet-cafe-game-loss-v1-v1-3bc38e69b37aa15a",
+    "active": true,
+    "bytes": {
+      "256": 19232,
+      "512": 60354,
+      "1024": 182394
+    }
+  },
+  {
+    "id": "kapi-night-market-sold-out-v1",
+    "version": "v2-72b66cb2b1623dcf",
+    "species": "capybara",
+    "sceneKey": "night-market-sold-out",
+    "base": "/ai-town/assets/pet-adventure/postcards/storybook-v1/kapi-night-market-sold-out-v1-v2-72b66cb2b1623dcf",
+    "active": true,
+    "bytes": {
+      "256": 20342,
+      "512": 67220,
+      "1024": 181788
+    }
+  },
+  {
+    "id": "kapi-bookshop-unexpected-book-v1",
+    "version": "v1-f76d34ce912b8350",
+    "species": "capybara",
+    "sceneKey": "bookshop-unexpected-book",
+    "base": "/ai-town/assets/pet-adventure/postcards/storybook-v1/kapi-bookshop-unexpected-book-v1-v1-f76d34ce912b8350",
+    "active": true,
+    "bytes": {
+      "256": 20988,
+      "512": 67602,
+      "1024": 188108
+    }
+  },
+  {
+    "id": "momo-internet-cafe-game-loss-v1",
+    "version": "v1-fa569d9eafb34d3d",
+    "species": "cat",
+    "sceneKey": "internet-cafe-game-loss",
+    "base": "/ai-town/assets/pet-adventure/postcards/storybook-v1/momo-internet-cafe-game-loss-v1-v1-fa569d9eafb34d3d",
+    "active": true,
+    "bytes": {
+      "256": 20576,
+      "512": 64204,
+      "1024": 184224
+    }
+  },
+  {
+    "id": "momo-night-market-sold-out-v1",
+    "version": "v1-ce1f1c0af3f26191",
+    "species": "cat",
+    "sceneKey": "night-market-sold-out",
+    "base": "/ai-town/assets/pet-adventure/postcards/storybook-v1/momo-night-market-sold-out-v1-v1-ce1f1c0af3f26191",
+    "active": true,
+    "bytes": {
+      "256": 21742,
+      "512": 71942,
+      "1024": 217562
+    }
+  },
+  {
+    "id": "momo-bookshop-unexpected-book-v1",
+    "version": "v1-ba5e07c0d4dc8c80",
+    "species": "cat",
+    "sceneKey": "bookshop-unexpected-book",
+    "base": "/ai-town/assets/pet-adventure/postcards/storybook-v1/momo-bookshop-unexpected-book-v1-v1-ba5e07c0d4dc8c80",
+    "active": true,
+    "bytes": {
+      "256": 22252,
+      "512": 71538,
+      "1024": 208086
+    }
+  },
+  {
+    "id": "abu-internet-cafe-game-loss-v1",
+    "version": "v1-79705ee0c85703a3",
+    "species": "dog",
+    "sceneKey": "internet-cafe-game-loss",
+    "base": "/ai-town/assets/pet-adventure/postcards/storybook-v1/abu-internet-cafe-game-loss-v1-v1-79705ee0c85703a3",
+    "active": true,
+    "bytes": {
+      "256": 19752,
+      "512": 58050,
+      "1024": 165398
+    }
+  },
+  {
+    "id": "abu-night-market-sold-out-v1",
+    "version": "v1-9e44d7d6446783ec",
+    "species": "dog",
+    "sceneKey": "night-market-sold-out",
+    "base": "/ai-town/assets/pet-adventure/postcards/storybook-v1/abu-night-market-sold-out-v1-v1-9e44d7d6446783ec",
+    "active": true,
+    "bytes": {
+      "256": 21668,
+      "512": 72582,
+      "1024": 212656
+    }
+  },
+  {
+    "id": "abu-bookshop-unexpected-book-v1",
+    "version": "v1-cdb1ea51baae9d09",
+    "species": "dog",
+    "sceneKey": "bookshop-unexpected-book",
+    "base": "/ai-town/assets/pet-adventure/postcards/storybook-v1/abu-bookshop-unexpected-book-v1-v1-cdb1ea51baae9d09",
+    "active": true,
+    "bytes": {
+      "256": 23494,
+      "512": 72094,
+      "1024": 201656
+    }
+  },
+  {
+    "id": "ran-internet-cafe-game-loss-v1",
+    "version": "vv1-321dd83bd200bf56",
+    "species": "fox",
+    "sceneKey": "internet-cafe-game-loss",
+    "base": "/ai-town/assets/pet-adventure/postcards/storybook-v1/ran-internet-cafe-game-loss-v1-vv1-321dd83bd200bf56",
+    "active": true,
+    "bytes": {
+      "256": 18084,
+      "512": 54072,
+      "1024": 163636
+    }
+  },
+  {
+    "id": "ran-night-market-sold-out-v1",
+    "version": "vv1-ad9b258d5f9aa2cd",
+    "species": "fox",
+    "sceneKey": "night-market-sold-out",
+    "base": "/ai-town/assets/pet-adventure/postcards/storybook-v1/ran-night-market-sold-out-v1-vv1-ad9b258d5f9aa2cd",
+    "active": true,
+    "bytes": {
+      "256": 22792,
+      "512": 74804,
+      "1024": 220562
+    }
+  },
+  {
+    "id": "ran-bookshop-unexpected-book-v1",
+    "version": "vv1-d2d245db65635458",
+    "species": "fox",
+    "sceneKey": "bookshop-unexpected-book",
+    "base": "/ai-town/assets/pet-adventure/postcards/storybook-v1/ran-bookshop-unexpected-book-v1-vv1-d2d245db65635458",
+    "active": true,
+    "bytes": {
+      "256": 21364,
+      "512": 65122,
+      "1024": 179084
+    }
+  },
+  {
+    "id": "kapi-nightclub-making-peace-v1",
+    "version": "v1-abbc65acd7fe842c",
+    "species": "capybara",
+    "sceneKey": "nightclub-making-peace",
+    "base": "/ai-town/assets/pet-adventure/postcards/storybook-v1/kapi-nightclub-making-peace-v1-v1-abbc65acd7fe842c",
+    "active": true,
+    "bytes": {
+      "256": 22110,
+      "512": 73998,
+      "1024": 227888
+    }
+  },
+  {
+    "id": "kapi-ai-community-friendly-help-v1",
+    "version": "v2-e6e7b00611b243a5",
+    "species": "capybara",
+    "sceneKey": "ai-community-friendly-help",
+    "base": "/ai-town/assets/pet-adventure/postcards/storybook-v1/kapi-ai-community-friendly-help-v1-v2-e6e7b00611b243a5",
+    "active": true,
+    "bytes": {
+      "256": 20946,
+      "512": 64918,
+      "1024": 179884
+    }
+  },
+  {
+    "id": "kapi-cafe-peaceful-pause-v1",
+    "version": "v1-cbd7c4b5a4406c86",
+    "species": "capybara",
+    "sceneKey": "cafe-peaceful-pause",
+    "base": "/ai-town/assets/pet-adventure/postcards/storybook-v1/kapi-cafe-peaceful-pause-v1-v1-cbd7c4b5a4406c86",
+    "active": true,
+    "bytes": {
+      "256": 20720,
+      "512": 71598,
+      "1024": 220930
+    }
+  },
+  {
+    "id": "momo-nightclub-making-peace-v1",
+    "version": "v1-75d92379e4a42436",
+    "species": "cat",
+    "sceneKey": "nightclub-making-peace",
+    "base": "/ai-town/assets/pet-adventure/postcards/storybook-v1/momo-nightclub-making-peace-v1-v1-75d92379e4a42436",
+    "active": true,
+    "bytes": {
+      "256": 21354,
+      "512": 72824,
+      "1024": 219404
+    }
+  },
+  {
+    "id": "momo-ai-community-friendly-help-v1",
+    "version": "v2-9166f07e970b7777",
+    "species": "cat",
+    "sceneKey": "ai-community-friendly-help",
+    "base": "/ai-town/assets/pet-adventure/postcards/storybook-v1/momo-ai-community-friendly-help-v1-v2-9166f07e970b7777",
+    "active": true,
+    "bytes": {
+      "256": 21534,
+      "512": 63598,
+      "1024": 168286
+    }
+  },
+  {
+    "id": "momo-cafe-peaceful-pause-v1",
+    "version": "v1-64048abaad38620d",
+    "species": "cat",
+    "sceneKey": "cafe-peaceful-pause",
+    "base": "/ai-town/assets/pet-adventure/postcards/storybook-v1/momo-cafe-peaceful-pause-v1-v1-64048abaad38620d",
+    "active": true,
+    "bytes": {
+      "256": 20744,
+      "512": 65824,
+      "1024": 189460
+    }
+  },
+  {
+    "id": "abu-nightclub-making-peace-v1",
+    "version": "v2-7b1afcfd193148ae",
+    "species": "dog",
+    "sceneKey": "nightclub-making-peace",
+    "base": "/ai-town/assets/pet-adventure/postcards/storybook-v1/abu-nightclub-making-peace-v1-v2-7b1afcfd193148ae",
+    "active": true,
+    "bytes": {
+      "256": 22480,
+      "512": 68362,
+      "1024": 198186
+    }
+  },
+  {
+    "id": "abu-ai-community-friendly-help-v1",
+    "version": "v1-9c9dad72230bbf5c",
+    "species": "dog",
+    "sceneKey": "ai-community-friendly-help",
+    "base": "/ai-town/assets/pet-adventure/postcards/storybook-v1/abu-ai-community-friendly-help-v1-v1-9c9dad72230bbf5c",
+    "active": true,
+    "bytes": {
+      "256": 20824,
+      "512": 68280,
+      "1024": 198596
+    }
+  },
+  {
+    "id": "abu-cafe-peaceful-pause-v1",
+    "version": "v1-1385b2d987232713",
+    "species": "dog",
+    "sceneKey": "cafe-peaceful-pause",
+    "base": "/ai-town/assets/pet-adventure/postcards/storybook-v1/abu-cafe-peaceful-pause-v1-v1-1385b2d987232713",
+    "active": true,
+    "bytes": {
+      "256": 22266,
+      "512": 74252,
+      "1024": 216760
+    }
+  },
+  {
+    "id": "ran-nightclub-making-peace-v1",
+    "version": "vv1-8ceadcfd40448b56",
+    "species": "fox",
+    "sceneKey": "nightclub-making-peace",
+    "base": "/ai-town/assets/pet-adventure/postcards/storybook-v1/ran-nightclub-making-peace-v1-vv1-8ceadcfd40448b56",
+    "active": true,
+    "bytes": {
+      "256": 22044,
+      "512": 73308,
+      "1024": 217994
+    }
+  },
+  {
+    "id": "ran-ai-community-friendly-help-v1",
+    "version": "vv1-74fd74ad392f7420",
+    "species": "fox",
+    "sceneKey": "ai-community-friendly-help",
+    "base": "/ai-town/assets/pet-adventure/postcards/storybook-v1/ran-ai-community-friendly-help-v1-vv1-74fd74ad392f7420",
+    "active": true,
+    "bytes": {
+      "256": 22878,
+      "512": 71786,
+      "1024": 201428
+    }
+  },
+  {
+    "id": "ran-cafe-peaceful-pause-v1",
+    "version": "vv1-c0cfcab520c59500",
+    "species": "fox",
+    "sceneKey": "cafe-peaceful-pause",
+    "base": "/ai-town/assets/pet-adventure/postcards/storybook-v1/ran-cafe-peaceful-pause-v1-vv1-c0cfcab520c59500",
+    "active": true,
+    "bytes": {
+      "256": 21836,
+      "512": 75886,
+      "1024": 239316
+    }
+  }
+]

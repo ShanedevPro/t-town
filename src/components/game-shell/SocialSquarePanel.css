@@ -1,0 +1,1335 @@
+/* Signal discovery: all rules are scoped to the reference-matched panels. */
+.signal-dialog {
+  width: 640px !important;
+  max-width: calc(100vw - 32px) !important;
+  max-height: calc(100dvh - 156px) !important;
+  color: #28190e;
+  font-family: system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  font-size: 18px;
+}
+.signal-dialog--responses {
+  width: 680px !important;
+}
+.signal-overlay {
+  background: rgb(0 0 0 / 0.28) !important;
+}
+.signal-panel {
+  background-color: #fffbea !important;
+  background-image: var(--signal-paper);
+  background-size: 640px;
+  background-blend-mode: soft-light;
+  border: 2px solid #241b11 !important;
+  border-radius: 0 0 5px 5px;
+  box-shadow: 4px 4px 0 #382714 !important;
+  max-height: inherit;
+}
+.signal-panel .ttown-dialog-header {
+  min-height: 64px;
+  padding: 8px 14px;
+  background-color: #804a2b;
+  background-image: linear-gradient(100deg, rgb(120 72 38 / 0.9), rgb(109 64 35 / 0.9)),
+    var(--signal-wood);
+  background-size: cover, 520px;
+  border-bottom: 2px solid #281a0e;
+}
+.signal-panel .ttown-dialog-header > b {
+  font-size: 32px;
+  font-weight: 800;
+  line-height: 1.2;
+}
+.signal-panel .ttown-dialog-header > button {
+  width: 42px;
+  height: 42px;
+  min-width: 42px;
+  min-height: 42px;
+  padding: 3px;
+  background: #b42f37;
+  border: 2px solid #29140d;
+  border-radius: 3px;
+  box-shadow:
+    inset 1px 1px 0 #ef9391,
+    2px 2px 0 #29140d;
+}
+.signal-body {
+  padding: 0 !important;
+  scrollbar-gutter: auto !important;
+}
+.signal-dialog button,
+.signal-dialog input,
+.signal-dialog textarea,
+.signal-dialog select {
+  font: inherit;
+}
+.signal-dialog button {
+  cursor: pointer;
+}
+.signal-dialog button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+.signal-dialog :is(button, input, textarea, select, [tabindex]):focus-visible {
+  outline: 3px solid #009ccb;
+  outline-offset: 3px;
+}
+.signal-tabs {
+  display: flex;
+  margin: 0 18px;
+  height: 63px;
+  border-bottom: 2px solid #e3cdae;
+  align-items: stretch;
+  gap: 4px;
+}
+.signal-tabs > button {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  min-width: 0;
+  padding: 10px 6px 7px;
+  font-weight: 750;
+  color: #28190e;
+  border-bottom: 4px solid transparent;
+}
+.signal-tabs > button.is-active {
+  color: #009dc9;
+  border-color: #009dc9;
+}
+.signal-tabs > .signal-filter-trigger {
+  flex: 0 0 48px;
+}
+.signal-discover {
+  padding: 24px 72px 20px;
+  position: relative;
+}
+.signal-card-stack {
+  position: relative;
+  touch-action: pan-y;
+  user-select: none;
+  transition: transform 0.13s ease-out;
+  z-index: 0;
+}
+.signal-card-stack::before,
+.signal-card-stack::after {
+  content: '';
+  position: absolute;
+  inset: 24px -13px 22px;
+  background: #f8eccf;
+  border: 2px solid #c2a07a;
+  border-radius: 10px;
+  transform: rotate(3deg);
+  z-index: -1;
+}
+.signal-card-stack::after {
+  transform: rotate(-3deg);
+}
+.signal-card {
+  position: relative;
+  padding: 35px 36px;
+  background: #fffbea;
+  background-image: var(--signal-paper);
+  background-size: 580px;
+  background-blend-mode: soft-light;
+  border: 2px solid #292317;
+  border-radius: 0;
+  clip-path: polygon(
+    12px 0,
+    calc(100% - 12px) 0,
+    100% 12px,
+    100% calc(100% - 12px),
+    calc(100% - 12px) 100%,
+    12px 100%,
+    0 calc(100% - 12px),
+    0 12px
+  );
+  min-height: 371px;
+  max-height: 49dvh;
+  overflow: auto;
+  scrollbar-width: thin;
+}
+.signal-identity {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  min-width: 0;
+}
+.signal-avatar {
+  width: 124px;
+  height: 124px;
+  flex: 0 0 124px;
+  overflow: hidden;
+}
+.signal-avatar > * {
+  transform: scale(1.55);
+  transform-origin: top left;
+}
+.signal-person {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+.signal-person strong {
+  font-size: 34px;
+  line-height: 1.2;
+  font-weight: 800;
+  overflow-wrap: anywhere;
+}
+.signal-person > span {
+  font-size: 23px;
+  font-weight: 700;
+  color: #8c7359;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+.signal-card-more {
+  position: absolute;
+  top: 16px;
+  right: 15px;
+  padding: 5px;
+}
+.signal-intro {
+  margin: 24px 0 20px;
+  font-size: 27px;
+  font-weight: 750;
+  line-height: 1.5;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.signal-interests {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 11px;
+}
+.signal-interests > span {
+  background: #f7e9cf;
+  border: 1.5px solid #bc9b70;
+  border-radius: 7px;
+  padding: 10px 17px;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+  max-width: 100%;
+}
+.signal-swipe-actions {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 55px;
+  margin-top: 22px;
+  padding-left: 34px;
+  position: relative;
+}
+.signal-swipe {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+.signal-swipe > span {
+  display: grid;
+  place-items: center;
+  width: 88px;
+  height: 88px;
+  border: 2px solid #24231b;
+  border-radius: 50%;
+  background: #f5e3c3;
+  box-shadow:
+    inset 3px 3px 0 #fff9e9,
+    2px 2px 0 #704329;
+}
+.signal-swipe > b {
+  font-size: 18px;
+  font-weight: 750;
+  white-space: nowrap;
+}
+.signal-swipe--interest > span {
+  background: #00a9d3;
+  color: #fff;
+  box-shadow:
+    inset 3px 3px 0 #81dcec,
+    2px 2px 0 #006d86;
+}
+.signal-undo {
+  position: absolute;
+  left: 60px;
+  top: 25px;
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border: 2px solid #bba17a;
+  background: #fff8e6;
+  border-radius: 3px;
+}
+.signal-button {
+  display: inline-flex;
+  gap: 7px;
+  align-items: center;
+  justify-content: center;
+  min-height: 43px;
+  padding: 8px 18px;
+  border: 1.5px solid #aa8866;
+  border-radius: 5px;
+  background: #fff5e2;
+  color: #302113;
+  font-weight: 750 !important;
+  box-shadow: inset 1px 1px 0 #fff;
+}
+.signal-button--primary {
+  color: #fff;
+  background: #0099bf;
+  border-color: #00617d;
+  box-shadow: inset 1px 1px 0 #71d0df;
+}
+.signal-button:not(:disabled):hover {
+  filter: brightness(0.97);
+}
+.signal-text-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #009ccc;
+  font-weight: 700 !important;
+  padding: 4px 0;
+}
+.signal-muted {
+  font-size: 16px;
+  color: #8d7c64;
+  font-weight: 600;
+  line-height: 1.5;
+}
+.signal-empty {
+  min-height: 270px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 16px;
+  padding: 28px 12px;
+}
+.signal-empty h3 {
+  font-size: 24px;
+  font-weight: 750;
+}
+.signal-empty p {
+  color: #887158;
+  line-height: 1.7;
+}
+.signal-success {
+  margin-top: 16px;
+  padding: 9px 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #ddf2e4;
+  color: #006d7d;
+  font-size: 14px;
+  border-radius: 7px;
+}
+.signal-success > button:first-of-type {
+  margin-left: auto;
+  text-decoration: underline;
+  font-weight: 700;
+}
+.signal-success > button:last-child {
+  flex-shrink: 0;
+}
+.signal-error {
+  margin: 12px 18px;
+  padding: 10px 12px;
+  background: #ffede4;
+  border: 1px solid #ca7661;
+  color: #8b3121;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  font-size: 15px;
+}
+.signal-responses {
+  padding: 17px 32px 16px;
+}
+.signal-response-tabs {
+  display: flex;
+  border-bottom: 2px solid #e6d3b5;
+  width: max-content;
+  margin-bottom: 10px;
+}
+.signal-response-tabs button {
+  padding: 12px 22px 10px;
+  font-weight: 750;
+  color: #8b745e;
+  border-bottom: 3px solid transparent;
+}
+.signal-response-tabs .is-active {
+  color: #009bbf;
+  border-color: #009bbf;
+}
+.signal-response-row {
+  position: relative;
+  border-top: 1.5px solid #e6d2b4;
+  padding: 18px 0;
+  min-height: 140px;
+}
+.signal-response-row:first-of-type {
+  margin-top: 12px;
+}
+.signal-identity--compact {
+  gap: 19px;
+}
+.signal-identity--compact .signal-avatar {
+  width: 96px;
+  height: 96px;
+  flex-basis: 96px;
+}
+.signal-identity--compact .signal-avatar > * {
+  transform: scale(1.2);
+}
+.signal-identity--compact .signal-person strong {
+  font-size: 25px;
+}
+.signal-identity--compact .signal-person > span {
+  font-size: 20px;
+}
+.signal-response-row .signal-identity {
+  align-items: flex-start;
+  min-height: 58px;
+  padding-left: 115px;
+}
+.signal-response-row .signal-avatar {
+  position: absolute;
+  left: 0;
+  top: 18px;
+}
+.signal-response-row .signal-person {
+  padding-top: 0;
+  gap: 4px;
+  padding-right: 26px;
+}
+.signal-response-copy {
+  margin-left: 115px;
+  margin-top: 7px;
+  font-size: 18px;
+  overflow-wrap: anywhere;
+}
+.signal-response-copy > strong {
+  font-weight: 700;
+}
+.signal-response-copy > p {
+  margin: 4px 0;
+  color: #8c755a;
+  font-weight: 600;
+  line-height: 1.4;
+}
+.signal-response-actions .signal-interests {
+  margin-top: 8px;
+  gap: 8px;
+}
+.signal-response-actions .signal-interests span {
+  padding: 5px 13px;
+  font-size: 16px;
+  border-color: #e0c9a5;
+}
+.signal-row-more {
+  position: absolute;
+  right: 0;
+  top: 17px;
+}
+.signal-response-actions {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 9px;
+  margin-left: 115px;
+}
+.signal-response-actions .signal-button {
+  font-size: 16px;
+  padding: 7px 15px;
+  min-height: 42px;
+}
+.signal-response-actions .signal-status {
+  margin-right: auto;
+}
+.signal-response-actions .signal-interests {
+  margin: 0 auto 0 0;
+  flex: 1;
+}
+.signal-response-actions .signal-interests span {
+  padding: 4px 13px;
+  font-size: 16px;
+}
+.signal-status {
+  display: inline-flex;
+  white-space: nowrap;
+  align-items: center;
+  padding: 5px 14px;
+  border-radius: 16px;
+  background: #efdfc5;
+  color: #8d724e;
+  font-size: 15px;
+  font-weight: 700;
+  border: 1px solid #e4c7a0;
+}
+.signal-status--active {
+  background: #e5f1d3;
+  color: #408225;
+  border-color: #96c766;
+}
+.signal-status--withdrawn,
+.signal-status--declined,
+.signal-status--expired {
+  background: #eae3d9;
+  color: #8c8270;
+  border-color: #d4c7b4;
+}
+.signal-mine {
+  padding: 18px 48px 19px;
+  text-align: center;
+}
+.signal-card--mine {
+  text-align: left;
+  padding: 20px 35px 24px;
+  min-height: 358px;
+  max-height: none;
+  overflow: visible;
+  min-width: 0;
+}
+.signal-card-state {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+.signal-active-dot::before {
+  content: '';
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  display: inline-block;
+  margin-right: 8px;
+  background: #56b521;
+}
+.signal-mine-actions {
+  display: flex;
+  gap: 18px;
+  margin-top: 20px;
+  margin-bottom: 16px;
+}
+.signal-mine-actions > button,
+.signal-pause-action {
+  flex: 1;
+  min-width: 0;
+  min-height: 62px;
+  font-size: 24px;
+}
+.signal-pause-action {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+.signal-pause-action > button {
+  flex: 1;
+  align-self: stretch;
+  font-size: inherit;
+  min-width: 0;
+}
+.signal-pause-help {
+  position: relative;
+  flex: 0 0 auto;
+}
+.signal-pause-help summary {
+  display: flex;
+  padding: 8px;
+  color: #8c755a;
+  cursor: pointer;
+  list-style: none;
+}
+.signal-pause-help summary::-webkit-details-marker {
+  display: none;
+}
+.signal-pause-help summary:focus-visible {
+  outline: 2px solid #009abe;
+  outline-offset: 2px;
+}
+.signal-pause-help p {
+  position: absolute;
+  right: 0;
+  bottom: calc(100% + 8px);
+  width: min(260px, 65vw);
+  margin: 4px 0 0;
+  padding: 12px 14px;
+  background: #fffbea;
+  border: 1px solid #b58f62;
+  box-shadow: 0 4px 12px #29231726;
+  font-size: 14px;
+  text-align: left;
+  line-height: 1.5;
+  z-index: 3;
+}
+.signal-unread-count {
+  display: inline-block;
+  margin-left: 7px;
+  padding: 1px 6px;
+  border-radius: 10px;
+  background: #aa3930;
+  color: #fffbea;
+  font-size: 12px;
+}
+.signal-unread-dot {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  margin-left: 6px;
+  border-radius: 50%;
+  background: #aa3930;
+}
+.signal-mine > .signal-text-button {
+  text-decoration: underline;
+}
+.signal-editor {
+  padding: 10px 48px 15px;
+}
+.signal-editor h2 {
+  font-size: 29px;
+  font-weight: 800;
+  margin: 0 0 9px;
+}
+.signal-editor-identity {
+  position: relative;
+  border-bottom: 2px solid #e6d3b5;
+  padding-bottom: 14px;
+  margin-bottom: 15px;
+}
+.signal-editor-identity .signal-person {
+  transform: translateY(-9px);
+}
+.signal-editor-identity small {
+  position: absolute;
+  left: 115px;
+  top: 72px;
+  color: #8d7c64;
+  font-weight: 600;
+  font-size: 16px;
+}
+.signal-dialog label {
+  display: block;
+  font-weight: 750;
+  margin-bottom: 6px;
+}
+.signal-dialog :is(input:not([type='checkbox']), textarea, select) {
+  display: block;
+  width: 100%;
+  padding: 11px 14px;
+  border: 1.5px solid #aa8b77;
+  border-radius: 4px;
+  background: rgb(255 255 255 / 0.38);
+  box-shadow: inset 1px 1px 0 #e8ddd0;
+  color: #22190f;
+  font-size: 18px;
+  line-height: 1.5;
+  font-weight: 600;
+}
+.signal-dialog textarea {
+  resize: vertical;
+  min-height: 90px;
+  max-height: 25dvh;
+}
+.signal-dialog input::placeholder {
+  color: #9c978b;
+}
+.signal-editor .signal-muted {
+  margin: 8px 0 22px;
+}
+.signal-interest-editor-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 0;
+  margin: 0 0 10px;
+  list-style: none;
+}
+.signal-interest-editor-list li {
+  display: flex;
+  align-items: center;
+  max-width: 100%;
+  padding-left: 12px;
+  border: 1px solid #c79862;
+  border-radius: 6px;
+  background: #f8eace;
+  font-size: 16px;
+  font-weight: 650;
+}
+.signal-interest-editor-list li > span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.signal-interest-editor-list button {
+  display: grid;
+  place-items: center;
+  flex: 0 0 44px;
+  width: 44px;
+  min-height: 44px;
+  border: 0;
+  border-radius: 4px;
+  color: #6d4a28;
+  background: transparent;
+  cursor: pointer;
+}
+.signal-interest-editor-list button:hover:not(:disabled) {
+  background: #ecd6b0;
+}
+.signal-interest-entry {
+  display: flex;
+  align-items: stretch;
+  gap: 10px;
+}
+.signal-interest-entry input {
+  min-width: 0;
+  flex: 1;
+}
+.signal-interest-entry .signal-button {
+  flex: 0 0 auto;
+  min-height: 44px;
+  padding: 8px 14px;
+  font-size: 16px;
+}
+.signal-editor-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 16px;
+  border-top: 2px solid #e6d3b5;
+  padding-top: 14px;
+  margin-top: 16px;
+}
+.signal-editor-footer .signal-button {
+  min-width: 160px;
+  min-height: 55px;
+  font-size: 21px;
+}
+.signal-small-dialog {
+  width: 410px !important;
+}
+.signal-small-dialog .ttown-dialog-header > b {
+  font-size: 25px;
+}
+.signal-small-dialog .ttown-dialog-header {
+  min-height: 61px;
+}
+.signal-subbody {
+  padding: 15px 24px 20px !important;
+  scrollbar-gutter: auto !important;
+}
+.signal-subbody .signal-editor-footer {
+  border: 0;
+  padding-top: 0;
+}
+.signal-subbody .signal-editor-footer > button {
+  min-width: 0;
+  flex: 1;
+  font-size: 20px;
+  min-height: 52px;
+  padding: 7px 12px;
+}
+.signal-subbody .signal-identity {
+  margin: 13px 0 17px;
+}
+.signal-subbody .signal-muted {
+  margin: 9px 0;
+}
+.signal-subbody > .signal-button {
+  width: 100%;
+  margin-top: 12px;
+}
+.signal-subbody label {
+  margin-top: 7px;
+  font-size: 17px;
+}
+.signal-greeting-sent {
+  background: #daf4e5;
+  color: #00778b;
+  font-size: 16px;
+  font-weight: 750;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  padding: 8px;
+  border-radius: 8px;
+}
+.signal-filter-dialog {
+  width: 430px !important;
+  position: absolute;
+  left: min(calc(50% + 36px), calc(100% - 446px));
+  top: max(16px, calc(50% - 280px));
+  max-height: calc(100dvh - 32px) !important;
+}
+.signal-filter-dialog .ttown-dialog-header {
+  background: transparent;
+  color: #302013;
+  border: 0;
+  padding: 16px 24px 2px;
+}
+.signal-filter-dialog .ttown-dialog-header > b {
+  font-size: 28px;
+  text-shadow: none;
+}
+.signal-filter-dialog .ttown-dialog-header > button {
+  border: none;
+  background: none;
+  box-shadow: none;
+  color: #302013;
+}
+.signal-filter-dialog .signal-subbody {
+  padding-top: 8px !important;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  overflow: hidden;
+}
+.signal-filter-dialog .signal-subbody > :not(.signal-school-grid) {
+  flex-shrink: 0;
+}
+.signal-filter-dialog .signal-school-grid {
+  min-height: 0;
+  max-height: 320px;
+  overflow-y: auto;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  padding-right: 4px;
+  overscroll-behavior: contain;
+}
+.signal-filter-dialog .signal-subbody > .signal-muted {
+  border-top: 2px solid #cbb798;
+  padding-top: 12px;
+}
+.signal-dialog .signal-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: 700;
+  padding: 5px 0;
+}
+.signal-checkbox input {
+  width: 28px;
+  height: 28px;
+  flex-shrink: 0;
+  border: 1.5px solid #a58971;
+  border-radius: 4px;
+  color: #0099bf;
+  accent-color: #0099bf;
+  background-color: #fff9eb;
+}
+.signal-school-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px 18px;
+  margin: 12px 0 24px;
+}
+.signal-school-grid .signal-checkbox {
+  font-size: 16px;
+}
+.signal-filter-dialog .signal-editor-footer {
+  border: 0;
+}
+@media (max-height: 820px) and (min-width: 701px) {
+  .signal-dialog {
+    max-height: calc(100dvh - 96px) !important;
+  }
+  .signal-discover {
+    padding-top: 18px;
+    padding-bottom: 15px;
+  }
+  .signal-card {
+    min-height: 310px;
+    padding: 24px;
+  }
+  .signal-intro {
+    font-size: 24px;
+    margin: 17px 0;
+  }
+  .signal-avatar {
+    width: 96px;
+    height: 96px;
+    flex-basis: 96px;
+  }
+  .signal-avatar > * {
+    transform: scale(1.2);
+  }
+  .signal-person strong {
+    font-size: 29px;
+  }
+  .signal-person > span {
+    font-size: 21px;
+  }
+  .signal-swipe > span {
+    width: 70px;
+    height: 70px;
+  }
+  .signal-swipe-actions {
+    margin-top: 15px;
+  }
+  .signal-undo {
+    top: 14px;
+  }
+}
+@media (max-width: 700px) {
+  .signal-dialog {
+    width: calc(100vw - 20px) !important;
+    max-width: calc(100vw - 20px) !important;
+    max-height: calc(100dvh - 32px) !important;
+    font-size: 16px;
+  }
+  .signal-overlay {
+    padding: 10px !important;
+  }
+  .signal-panel .ttown-dialog-header {
+    min-height: 54px;
+    padding: 6px 10px;
+  }
+  .signal-panel .ttown-dialog-header > b {
+    font-size: 25px;
+  }
+  .signal-panel .ttown-dialog-header > button {
+    width: 38px;
+    height: 38px;
+    min-height: 38px;
+    min-width: 38px;
+  }
+  .signal-tabs {
+    margin: 0 10px;
+    height: 58px;
+    gap: 0;
+  }
+  .signal-tabs > button {
+    gap: 6px;
+    font-size: 15px;
+    padding: 8px 2px 5px;
+  }
+  .signal-tabs svg {
+    width: 21px;
+    height: 21px;
+  }
+  .signal-tabs > .signal-filter-trigger {
+    flex-basis: 31px;
+  }
+  .signal-discover {
+    padding: 22px 22px 19px;
+  }
+  .signal-card {
+    min-height: 325px;
+    max-height: 53dvh;
+    padding: 25px 23px;
+    border-radius: 10px;
+  }
+  .signal-card-stack::before,
+  .signal-card-stack::after {
+    inset: 15px -7px;
+  }
+  .signal-avatar {
+    width: 80px;
+    height: 80px;
+    flex-basis: 80px;
+  }
+  .signal-avatar > * {
+    transform: none;
+  }
+  .signal-identity {
+    gap: 15px;
+  }
+  .signal-person strong {
+    font-size: 26px;
+  }
+  .signal-person > span {
+    font-size: 17px;
+  }
+  .signal-intro {
+    font-size: 22px;
+    margin: 24px 0 21px;
+  }
+  .signal-interests {
+    gap: 8px;
+  }
+  .signal-interests > span {
+    padding: 7px 10px;
+    font-size: 15px;
+  }
+  .signal-card-more {
+    right: 5px;
+    top: 6px;
+  }
+  .signal-swipe-actions {
+    padding-left: 33px;
+    gap: 29px;
+    margin-top: 22px;
+  }
+  .signal-swipe > span {
+    width: 70px;
+    height: 70px;
+  }
+  .signal-swipe > b {
+    font-size: 15px;
+  }
+  .signal-swipe svg {
+    width: 33px;
+    height: 33px;
+  }
+  .signal-undo {
+    left: 5px;
+    width: 40px;
+    height: 40px;
+    top: 16px;
+  }
+  .signal-success {
+    flex-wrap: wrap;
+  }
+  .signal-success button {
+    min-height: 32px;
+  }
+  .signal-responses {
+    padding: 14px 18px;
+  }
+  .signal-response-tabs button {
+    padding: 8px 18px;
+  }
+  .signal-muted {
+    font-size: 14px;
+  }
+  .signal-response-row {
+    min-height: 170px;
+    padding: 16px 0;
+  }
+  .signal-identity--compact .signal-avatar {
+    width: 64px;
+    height: 64px;
+    flex-basis: 64px;
+  }
+  .signal-identity--compact .signal-avatar > * {
+    transform: scale(0.8);
+  }
+  .signal-identity--compact .signal-person strong {
+    font-size: 22px;
+  }
+  .signal-identity--compact .signal-person > span {
+    font-size: 16px;
+  }
+  .signal-response-copy {
+    margin-left: 79px;
+    margin-top: 8px;
+    font-size: 15px;
+  }
+  .signal-response-actions {
+    margin-left: 79px;
+    gap: 8px;
+  }
+  .signal-response-actions .signal-button {
+    min-height: 43px;
+    padding: 7px 12px;
+    font-size: 14px;
+  }
+  .signal-status {
+    font-size: 13px;
+    padding: 5px 10px;
+  }
+  .signal-row-more {
+    top: 10px;
+    right: -3px;
+  }
+  .signal-mine {
+    padding: 16px 18px;
+  }
+  .signal-card--mine {
+    padding: 18px 22px;
+  }
+  .signal-mine-actions {
+    gap: 12px;
+  }
+  .signal-mine-actions > button,
+  .signal-pause-action {
+    font-size: 19px;
+    min-height: 51px;
+  }
+  .signal-editor {
+    padding: 13px 22px 18px;
+  }
+  .signal-editor h2 {
+    font-size: 25px;
+  }
+  .signal-editor-identity {
+    padding-bottom: 15px;
+  }
+  .signal-editor-identity small {
+    left: 79px;
+    top: 48px;
+    font-size: 13px;
+  }
+  .signal-editor-identity .signal-person {
+    transform: translateY(-8px);
+  }
+  .signal-editor .signal-muted {
+    margin-bottom: 18px;
+  }
+  .signal-dialog :is(input:not([type='checkbox']), textarea, select) {
+    font-size: 16px;
+    padding: 10px;
+  }
+  .signal-editor-footer {
+    gap: 12px;
+  }
+  .signal-editor-footer .signal-button {
+    flex: 1;
+    min-width: 0;
+    min-height: 48px;
+    font-size: 18px;
+  }
+  .signal-small-dialog {
+    width: min(410px, calc(100vw - 30px)) !important;
+  }
+  .signal-subbody {
+    padding: 13px 20px 19px !important;
+  }
+  .signal-subbody .signal-editor-footer > button {
+    font-size: 17px;
+  }
+  .signal-filter-dialog {
+    width: min(430px, calc(100vw - 30px)) !important;
+    left: 50%;
+    top: max(16px, calc(50% - 280px));
+    transform: translateX(-50%);
+  }
+  .signal-school-grid {
+    gap: 9px 12px;
+  }
+  .signal-school-grid .signal-checkbox {
+    font-size: 14px;
+  }
+  .signal-checkbox input {
+    width: 24px;
+    height: 24px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .signal-card-stack {
+    transition: none;
+    transform: none !important;
+  }
+}
+
+/* Measured desktop geometry; mobile retains its own compact spacing. */
+@media (min-width: 701px) {
+  .signal-dialog:not(.signal-small-dialog):not(.signal-filter-dialog) {
+    transform: translateY(-20px);
+  }
+  .signal-editor textarea {
+    height: 92px;
+    min-height: 92px;
+  }
+  .signal-editor input {
+    padding-top: 6px !important;
+    padding-bottom: 6px !important;
+  }
+  .signal-filter-dialog .ttown-dialog-header {
+    min-height: 52px;
+  }
+  .signal-filter-dialog .signal-school-grid {
+    margin: 8px 0 15px;
+  }
+  .signal-card::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background:
+      linear-gradient(135deg, transparent 7px, #292317 7px 9px, transparent 9px) top left,
+      linear-gradient(225deg, transparent 7px, #292317 7px 9px, transparent 9px) top right,
+      linear-gradient(45deg, transparent 7px, #292317 7px 9px, transparent 9px) bottom left,
+      linear-gradient(315deg, transparent 7px, #292317 7px 9px, transparent 9px) bottom right;
+    background-size: 14px 14px;
+    background-repeat: no-repeat;
+  }
+}
+@media (max-width: 700px) {
+  .signal-response-row .signal-identity {
+    padding-left: 79px;
+    min-height: 56px;
+  }
+  .signal-response-row .signal-avatar {
+    top: 16px;
+  }
+  .signal-response-actions .signal-interests {
+    flex-basis: 100%;
+  }
+  .signal-response-actions .signal-interests span {
+    font-size: 14px;
+    padding: 4px 8px;
+  }
+}
+
+.signal-university-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+@media (min-width: 701px) {
+  .signal-response-row[data-sent='true'] {
+    min-height: 166px;
+  }
+  .signal-response-row[data-sent='true'] .signal-response-copy {
+    padding-right: 156px;
+  }
+  .signal-response-row[data-sent='true'] .signal-response-actions {
+    position: absolute;
+    right: 0;
+    top: 80px;
+    margin: 0;
+    max-width: 195px;
+  }
+}
+
+/* My card uses the dialog scroll area, even under compact viewport rules. */
+.signal-card.signal-card--mine {
+  max-height: none;
+  overflow: visible;
+}
+
+/* Keep a readable name column beside the portrait on narrow phones. */
+@media (max-width: 380px) {
+  .signal-card {
+    padding: 22px 18px;
+  }
+  .signal-card .signal-identity {
+    gap: 12px;
+  }
+  .signal-card .signal-avatar {
+    width: 56px;
+    height: 56px;
+    flex-basis: 56px;
+  }
+  .signal-card .signal-person strong {
+    font-size: 20px;
+  }
+  .signal-card .signal-intro {
+    font-size: 20px;
+  }
+}
+
+/* The hub keeps navigation fixed; each tab retains its own content scroll. */
+.signal-body--hub {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden !important;
+}
+.signal-body--hub > .signal-tabs {
+  flex-shrink: 0;
+}
+.signal-tab-panel {
+  flex: 1;
+  min-height: 0;
+  min-width: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+.signal-tab-panel[hidden] {
+  display: none;
+}
+.signal-tab-panel--forum:not([hidden]) {
+  display: flex;
+  overflow: hidden;
+}
+.signal-discover-toolbar {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 22px 0;
+}
+.signal-daily-allowance {
+  font-weight: 600;
+}
+.signal-allowance-control {
+  position: relative;
+  margin-right: auto;
+}
+.signal-allowance-trigger {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  color: #705338;
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+}
+.signal-allowance-trigger[aria-expanded='true'] {
+  color: #009dc9;
+}
+.signal-allowance-popover {
+  position: absolute;
+  z-index: 5;
+  top: calc(100% + 4px);
+  left: 0;
+  width: 280px;
+  max-width: calc(100vw - 72px);
+  padding: 12px 14px;
+  border: 1px solid #c9ad87;
+  background: #fffbed;
+  box-shadow: 0 4px 12px #34211620;
+  color: #705338;
+  font-size: 14px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.signal-allowance-popover p {
+  margin: 0;
+}
+.signal-allowance-popover p + p {
+  margin-top: 6px;
+  font-size: 12px;
+}
+.signal-quota-notice {
+  margin: 0 0 12px;
+  font-size: 14px;
+  color: #705338;
+  line-height: 1.4;
+}
+.signal-discover-toolbar .signal-filter-trigger {
+  display: grid;
+  place-items: center;
+  min-height: 44px;
+  min-width: 44px;
+  color: #705338;
+}
+.signal-discover-toolbar + .signal-discover {
+  padding-top: 8px;
+}
+@media (max-width: 700px) {
+  .signal-body--hub .signal-tabs {
+    height: 68px;
+  }
+  .signal-body--hub .signal-tabs > button {
+    flex-direction: column;
+    gap: 3px;
+    font-size: 13px;
+    line-height: 1.2;
+    min-height: 44px;
+  }
+  .signal-body--hub .signal-tabs > button > span {
+    position: relative;
+    white-space: nowrap;
+  }
+  .signal-body--hub .signal-unread-dot {
+    position: absolute;
+    right: -9px;
+    top: 0;
+    margin: 0;
+  }
+  .signal-discover-toolbar {
+    padding-right: 12px;
+  }
+}
